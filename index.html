@@ -137,16 +137,21 @@
     .seg button { padding: 10px 0; }
     .chips button { min-height: 40px; padding: 6px 15px; }
   }
+  html.zoomed, html.zoomed * { touch-action: auto !important; }   /* a page zoomed anyway: the browser's pinch takes it back */
   html[data-input=touch] kbd, html[data-input=touch] .keys-only, html:not([data-input=touch]) .touch-only { display: none; }
-  #stick { display: none; position: fixed; z-index: 4; bottom: calc(var(--tb-h) + 24px + var(--sab)); right: calc(22px + var(--sar)); width: 124px; height: 124px; border-radius: 50%; background: rgba(12, 18, 24, .4); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .35); opacity: .8; transition: opacity .2s; }
+  #stick { display: none; position: fixed; z-index: 5; touch-action: none; bottom: calc(var(--tb-h) + 24px + var(--sab)); right: calc(22px + var(--sar)); width: 124px; height: 124px; border-radius: 50%; background: rgba(12, 18, 24, .4); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .35); opacity: .8; transition: opacity .2s; }
   html[data-input=touch] body[data-mode=walk]:not(.bare, .fplan) #stick { display: block; }
   @media (orientation: landscape), (min-width: 761px) { #stick { right: auto; left: calc(22px + var(--sal)); } }   /* two hands: the left thumb walks */
   #stick.held { opacity: 1; }
   #stick svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .75; }
   #stick .knob { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; background: rgba(255, 255, 255, .88); box-shadow: 0 2px 10px rgba(0, 0, 0, .35); pointer-events: none; }
-  #coach { position: fixed; inset: 0; z-index: 9; display: grid; place-items: center; padding: 20px; background: rgba(8, 12, 16, .55); }
+  @media (max-height: 500px) {                          /* a phone on its side: room for the stick under the minimap, over the open bar */
+    #stick { width: 100px; height: 100px; bottom: calc(var(--tb-h) + 14px + var(--sab)); }
+    #stick .knob { width: 44px; height: 44px; margin: -22px 0 0 -22px; }
+  }
+  #coach { position: fixed; inset: 0; z-index: 9; display: grid; padding: 20px; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; background: rgba(8, 12, 16, .55); }
   #coach[hidden] { display: none; }
-  #coach .card { width: min(340px, 100%); box-sizing: border-box; padding: 18px 20px; border-radius: 16px; background: rgba(14, 20, 27, .97); box-shadow: 0 10px 40px rgba(0, 0, 0, .45); }
+  #coach .card { margin: auto; width: min(340px, 100%); box-sizing: border-box; padding: 18px 20px; border-radius: 16px; background: rgba(14, 20, 27, .97); box-shadow: 0 10px 40px rgba(0, 0, 0, .45); }
   #coach h2 { margin: 0 0 6px; font-size: 18px; color: #ffd27a; }
   #coach ul { margin: 0 0 16px; padding: 0; list-style: none; }
   #coach li { padding: 7px 0; border-top: 1px solid rgba(255, 255, 255, .08); font-size: 14px; line-height: 1.5; opacity: .92; }
@@ -166,7 +171,7 @@ body.panel #floorplan { --right-free: var(--panel-w); }
 #floorplan .close { width: 34px; height: 34px; padding: 0; border-radius: 50%; background: rgba(29, 35, 42, .9); display: grid; place-items: center; }
 #floorplan .zoom { position: absolute; left: calc(14px + var(--sal)); top: 50%; transform: translateY(-50%); flex-direction: column; z-index: 2; cursor: default; }
 #floorplan .zoom button { width: 34px; height: 34px; padding: 0; font: 600 18px/1 "Inter", sans-serif; background: transparent; }
-#floorplan .layers-pop { touch-action: pan-y; position: absolute; top: 56px; right: 60px; z-index: 3; width: 300px; padding: 12px 14px 2px; border-radius: 12px; background: rgba(14, 20, 27, .96); color: #fff; box-shadow: 0 8px 30px rgba(0, 0, 0, .35); cursor: default; }
+#floorplan .layers-pop { touch-action: pan-y; position: absolute; top: var(--fp-top, 56px); right: calc(60px + var(--sar)); max-height: calc(100% - var(--fp-top, 56px) - 14px - var(--sab)); overflow-y: auto; overscroll-behavior: contain; box-sizing: border-box; z-index: 3; width: 300px; padding: 12px 14px 2px; border-radius: 12px; background: rgba(14, 20, 27, .96); color: #fff; box-shadow: 0 8px 30px rgba(0, 0, 0, .35); cursor: default; }
 #floorplan .layers-pop .sw { font-size: 13px; gap: 12px; }
 #floorplan .m-clear { background: #6b2b26 !important; color: #fff !important; }
 #floorplan .foot { position: absolute; bottom: calc(14px + var(--sab)); left: calc(18px + var(--sal)); display: flex; align-items: flex-end; gap: 16px; pointer-events: none; font-size: 12px; z-index: 2; }
@@ -179,13 +184,13 @@ body.panel #floorplan { --right-free: var(--panel-w); }
 #floorplan .card i { font-style: normal; opacity: .68; white-space: nowrap; }
 #floorplan .card span { text-align: left; }
 #floorplan .card .go { pointer-events: auto; width: 100%; margin-top: 8px; background: #ffd27a; color: #1a1408; font-weight: 700; }
-#floorplan .areas { touch-action: pan-y; position: absolute; top: 60px; right: 14px; bottom: 60px; z-index: 2; width: 330px; overflow-y: auto; padding: 10px 12px; border-radius: 12px; background: rgba(14, 20, 27, .94); color: #fff; cursor: default; font-size: 12.5px; }
+#floorplan .areas { touch-action: pan-y; position: absolute; top: var(--fp-top, 60px); right: calc(14px + var(--sar)); bottom: 60px; z-index: 2; width: 330px; overflow-y: auto; padding: 10px 12px; border-radius: 12px; background: rgba(14, 20, 27, .94); color: #fff; cursor: default; font-size: 12.5px; }
 #floorplan .areas h3 { margin: 0 0 6px; font-size: 13.5px; color: #ffd27a; }
 #floorplan .areas table { width: 100%; border-collapse: collapse; }
 #floorplan .areas th { font-weight: 500; opacity: .6; text-align: start; padding: 3px 4px; }
 #floorplan .areas td { padding: 4px; border-top: 1px solid rgba(255, 255, 255, .07); }
 #floorplan .areas tbody tr { cursor: pointer; }
-#floorplan .areas tbody tr:hover { background: rgba(255, 210, 122, .14); }
+@media (hover: hover) { #floorplan .areas tbody tr:hover { background: rgba(255, 210, 122, .14); } }   /* a tap leaves no hover behind */
 #floorplan .areas .n { font: 500 12px "Inter", sans-serif; direction: ltr; text-align: left; white-space: nowrap; font-variant-numeric: tabular-nums; }
 #floorplan .areas tfoot td { font-weight: 700; color: #ffd27a; }
 #floorplan .areas .note { margin: 8px 0 0; font-size: 11.5px; opacity: .65; }
@@ -237,7 +242,7 @@ body.panel #floorplan { --right-free: var(--panel-w); }
   #floorplan .tools { width: 100%; }
   #floorplan .tools button { flex: 1 1 auto; padding: 4px; }
   #floorplan .areas { top: auto; bottom: 14px; left: 14px; z-index: 3; width: auto; height: 40%; }   /* over the key while open */
-  #floorplan .layers-pop { top: 136px; right: 14px; left: 14px; width: auto; }
+  #floorplan .layers-pop { right: calc(14px + var(--sar)); left: calc(14px + var(--sal)); width: auto; }
   #floorplan .foot { right: 14px; flex-wrap: wrap; gap: 6px 12px; }
   #floorplan .hint { flex-basis: 100%; }
 }
@@ -316,7 +321,7 @@ body.panel #floorplan { --right-free: var(--panel-w); }
   <section>
     <h2>العرض</h2>
     <label class="sw"><span>المسقط المصغّر <kbd>M</kbd></span><input type="checkbox" id="opt-plan" checked></label>
-    <label class="sw"><span>فتح الأبواب تلقائيًا عند الاقتراب <kbd>O</kbd></span><input type="checkbox" id="opt-doors" checked></label>
+    <label class="sw"><span>فتح الأبواب تلقائيًا عند الاقتراب <kbd>O</kbd></span><input type="checkbox" id="opt-doors"></label>
     <div class="grid">
       <button data-act="photo">حفظ صورة<kbd>P</kbd></button><button data-act="full">ملء الشاشة</button>
       <button data-act="floorplan" class="wide">المساقط الأفقية بالأبعاد والقياس<kbd>L</kbd></button>
@@ -88920,6 +88925,10 @@ export class Measure {
         + `<g transform="translate(${(x0 + x1) / 2} ${(y0 + y1) / 2}) rotate(${ang})"><rect x="${-w / 2}" y="${top}" width="${w}" height="${h}" rx="${0.55 * fs}"/>`
         + `<text class="mv" y="${top + 1.1 * fs}">${esc(main)}</text>` + (sub ? `<text class="mx" y="${top + 2.08 * fs}">${esc(sub)}</text>` : '') + '</g></g>');
     }
+    if (this.a && !(this.b && Math.hypot(this.b[0] - this.a[0], this.b[1] - this.a[1]) >= 0.005)) {   // a first point by touch, no line yet
+      const [x, y] = T(...this.a);
+      out.push(`<g class="ms"><circle cx="${x}" cy="${y}" r="3.5"/></g>`);
+    }
     if (this.snapAt) { const [x, y] = T(...this.snapAt); out.push(`<circle class="snap" cx="${x}" cy="${y}" r="6"/>`); }
     return out.join('');
   }
@@ -89017,8 +89026,13 @@ export class FloorPlan {
   layout(free) {
     this.free = free;
     if (!this.on) return;
+    this.barsBottom();
     if (!this.view || this.fitted) return this.fit(this.fitted || this.box);   // a fitted view refits on resize
     this.apply();
+  }
+
+  barsBottom() {                                        // the layers list and the area table open under the tool bars, as wrapped
+    this.el.style.setProperty('--fp-top', `${Math.round(this.el.querySelector('.top').getBoundingClientRect().bottom + 8)}px`);
   }
 
   edges() {                                              // px the bars take; the area table sits beside the plan, on phones under it
@@ -89160,6 +89174,7 @@ export class FloorPlan {
     q('.t-table').setAttribute('aria-pressed', String(this.tool.table));
     q('.m-clear').hidden = !this.tool.measure;
     this.el.classList.toggle('measuring', this.tool.measure);
+    if (this.on) this.barsBottom();                      // the clear button can wrap the bars onto another row
   }
 
   toast(msg) {
@@ -89244,7 +89259,8 @@ export class FloorPlan {
       pts.delete(e.pointerId);
       el.classList.remove('panning');
       if (clicked && drag && drag.far <= slop(drag)) this.tap(local(e), drag.touch, e.shiftKey);
-      drag = null; pinch = 0;
+      drag = pts.size === 1 ? { p: [...pts.values()][0], far: Infinity, touch: true } : null;   // the finger left after a pinch pans on
+      pinch = 0;
     };
     el.addEventListener('pointerup', (e) => up(e, true));
     el.addEventListener('pointercancel', (e) => up(e, false));
@@ -89333,6 +89349,13 @@ export class TimeBar {
     this.date.value = this.today = cairoNow().date;
     this.slider.value = START_HOUR * 60;
     this.slider.addEventListener('input', () => { this.glide = null; this.apply(); });
+    this.slider.addEventListener('pointerdown', (e) => {   // iOS moves a range by its thumb only: a touch on the track sets the hour too
+      if (e.pointerType !== 'touch') return;
+      const r = this.slider.getBoundingClientRect();
+      this.slider.value = Math.round(Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * this.slider.max);
+      this.glide = null;
+      this.apply();
+    });
     this.slider.addEventListener('pointerup', () => this.slider.blur());   // the keys go back to walking
     this.date.addEventListener('change', () => this.newDay());
     this.play.innerHTML = PLAY;
@@ -89737,6 +89760,7 @@ import { mergeGeometries, mergeVertices } from 'BufferGeometryUtils';
 import { lawnShader } from 'greenery';
 
 const PASS = /door leaves|entrance doors|steel doors|gates|sliding|rug|pendant/i;   // closed leaves and gates do not stop the walker
+const swings = (o) => { for (; o; o = o.parent) if (o.userData.door_turn || o.userData.door_slide) return true; return false; };   // a door leaf or gate
 const PATTERNS = [          // material name → [tile x (m), tile y (m), joint (m), tone variation, running bond]
   [/ceramic floor/i, [0.30, 0.30, 0.003, 0.03, 0]], [/ceramic wall/i, [0.60, 0.30, 0.002, 0.0, 0]],
   [/marble/i, [0.60, 0.60, 0.0015, 0.05, 0]], [/porcelain/i, [0.60, 0.60, 0.002, 0.03, 0]],
@@ -89899,7 +89923,7 @@ export function prepare(root, daylight) {              // returns the walker's s
     if (glass) o.castShadow = false;
     if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere();
     const huge = col === 'Neighbors' && o.geometry.boundingSphere.radius * o.matrixWorld.getMaxScaleOnAxis() > FAR_RADIUS;   // roads and sand stay walkable
-    if ((col !== 'Plants' || hedge) && !glass && !huge && !PASS.test(name)) solids.push(o);   // glass railings do stop the walker
+    if ((col !== 'Plants' || hedge) && !glass && !huge && !PASS.test(name) && !swings(o)) solids.push(o);   // glass railings do stop the walker
   });
   batch(root, new Set(mirrors));
   return { solids, panes, mirrors };
@@ -89909,11 +89933,11 @@ export function prepare(root, daylight) {              // returns the walker's s
 // more of its frame on each draw than on its triangles. The originals stay in place, hidden, for the walker's rays, the
 // picking and the greenery; the drawn copies take no rays. Moving doors, mirrors and see-through materials stay apart.
 function batch(root, keep) {
-  const groups = new Map(), moves = (o) => { for (; o; o = o.parent) if (o.userData.door_turn || o.userData.door_slide) return true; return false; };
+  const groups = new Map();
   root.updateMatrixWorld(true);
   const toRoot = root.matrixWorld.clone().invert(), local = new THREE.Matrix4();
   root.traverse((o) => {
-    if (!o.isMesh || !o.visible || keep.has(o) || o.material.transparent || moves(o)) return;
+    if (!o.isMesh || !o.visible || keep.has(o) || o.material.transparent || swings(o)) return;
     const g = o.geometry, tag = exported(o);
     const key = [tag ? tag.userData.col : '', o.material.uuid, o.castShadow, !!g.index, Object.keys(g.attributes).sort()].join('|');
     if (!groups.has(key)) groups.set(key, []);
@@ -90295,11 +90319,11 @@ export class Mirrors {
   }
 }
 </script>
-<script type="text/plain" id="m-doors">// Doors and gates open as the walker comes up to them and close once they have moved on. Each leaf is its own node,
-// placed on its hinge by the build: door_turn = [closed, open] degrees about the vertical from the pose it was saved in,
-// or door_slide = [dx, dy] (Blender metres) from that pose to its closed place in a wall pocket.
-// A click on a leaf opens or shuts its doorway by hand (both leaves of a double gate); that holds until the walker has
-// been at the door and walked away. With auto off, doors stay shut unless opened by hand.
+<script type="text/plain" id="m-doors">// Doors and gates stay shut and the walker passes through them; with auto on (key O) they open as the walker comes up
+// to them and close once they have moved on. Each leaf is its own node, placed on its hinge by the build: door_turn =
+// [closed, open] degrees about the vertical from the pose it was saved in, or door_slide = [dx, dy] (Blender metres) from
+// that pose to its closed place in a wall pocket. A click on a leaf opens or shuts its doorway by hand (both leaves of a
+// double gate); that holds until the walker has been at the door and walked away.
 import * as THREE from 'three';
 
 const NEAR = 1.7, GATE_NEAR = 3.2, AWAY = 0.8;        // m: opens within NEAR of the leaf, closes past NEAR + AWAY
@@ -90311,7 +90335,7 @@ const UP = new THREE.Vector3(0, 1, 0);
 export class Doors {
   constructor(root) {
     this.list = [];
-    this.auto = true;
+    this.auto = false;
     root.traverse((o) => {
       const { door_turn: turn, door_slide: slide } = o.userData;
       if (!turn && !slide) return;
@@ -90461,12 +90485,12 @@ const SETTLE = 350;                                    // ms without movement be
 const SHADOW = HANDHELD ? 2048 : 4096;                 // px: sun shadow map (2048 is still 3 cm per texel over the plot)
 const SLOP = { mouse: 4, touch: 10 };                  // px a press may drift and still be a tap (a finger drifts more)
 const DOUBLE_TAP = { ms: 300, px: 30 };                // two taps this close fly the drone in (dblclick is a mouse event)
+const ZOOM_TAP = { ms: 500, px: 40 };                  // a second tap this close could zoom the page on iOS
 const HINT_KEY = 'villa92-touch-hint';                 // the first-visit touch guide was closed
 
 // The controls follow the hand in use: a finger shows the stick and gesture wording, a mouse (an iPad trackpad too) the keys.
 const root = document.documentElement, touch = () => root.dataset.input === 'touch';
 root.dataset.input = matchMedia('(hover: none) and (pointer: coarse)').matches ? 'touch' : 'mouse';
-document.addEventListener('gesturestart', (e) => e.preventDefault());   // iOS Safari: a pinch on a bar must not zoom the page
 
 const $ = (id) => document.getElementById(id);
 const site = JSON.parse($('site').textContent);
@@ -90720,6 +90744,7 @@ function doubleTap(x, y) {
 
 canvas.addEventListener('contextmenu', (e) => e.preventDefault());
 canvas.addEventListener('pointerdown', (e) => {
+  if (panel.isOpen && innerWidth <= NARROW && touch()) return panel.open(false);   // a floating panel: a tap beside it closes it
   canvas.setPointerCapture(e.pointerId);
   pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
   const finger = e.pointerType !== 'mouse';
@@ -90820,14 +90845,38 @@ canvas.addEventListener('webglcontextrestored', () => {   // drawn pictures are 
   layout();                                            // redraws the plan
   toast('عاد عرض الرسوم');
 });
-addEventListener('resize', () => {
+function fit() {
   dprMax = fitDpr();
   Object.assign(quality, { dpr: Math.min(quality.dpr, dprMax), cap: Math.min(quality.cap, dprMax) });
   camera.aspect = innerWidth / innerHeight;
   renderer.setSize(innerWidth, innerHeight);
   layout();
   camera.updateProjectionMatrix();
-});
+}
+addEventListener('resize', fit);
+
+// The page itself never zooms: the view has its own pinch. iOS Safari still zoomed it on a quick second tap where it
+// skips touch-action (the stick's knob), and a reload kept that zoom while the blocked pinch could not undo it. So a
+// pinch and a second quick tap lose their default (the controls listen to pointer events, which still come), and a page
+// found zoomed hands the gestures back to the browser until it is pinched out.
+const zoomed = () => !!window.visualViewport && visualViewport.scale > 1.01;
+const ZOOMED = 'الصفحة مكبَّرة: قرّب إصبعين على الشاشة لإعادتها إلى حجمها';
+document.addEventListener('gesturestart', (e) => { if (!zoomed()) e.preventDefault(); });
+let tapEnd = { t: -Infinity, x: 0, y: 0 };
+document.addEventListener('touchend', (e) => {
+  const p = e.changedTouches[0];
+  const again = e.timeStamp - tapEnd.t < ZOOM_TAP.ms && Math.hypot(p.clientX - tapEnd.x, p.clientY - tapEnd.y) < ZOOM_TAP.px;
+  if (again && !zoomed() && !e.target.closest('input, button, label, summary, select, a')) e.preventDefault();
+  tapEnd = { t: e.timeStamp, x: p.clientX, y: p.clientY };
+}, { passive: false });
+function zoomCheck() {
+  if (zoomed() === root.classList.contains('zoomed')) return;
+  root.classList.toggle('zoomed');
+  if (zoomed()) toast(ZOOMED, 6000);
+  else fit();                                          // sized while zoomed, the view may be smaller than the screen
+}
+if (window.visualViewport) visualViewport.addEventListener('resize', zoomCheck);
+zoomCheck();
 
 function droneKeys(dt) {
   const has = (...c) => c.some((k) => keys.has(k)), v = (a, b) => (has(...a) ? 1 : 0) - (has(...b) ? 1 : 0);
@@ -90989,6 +91038,7 @@ new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parse(modelBytes(), '', (gltf
     $('loader').classList.add('done');
     setTimeout(() => $('loader').remove(), 600);
     showCoach();
+    if (zoomed()) toast(ZOOMED, 6000);                  // a zoom a reload kept: its first hint was behind the loader
     window.__ready = true;
     let last = performance.now();
     quality.since = last;
