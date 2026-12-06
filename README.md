@@ -12,7 +12,7 @@
 - `F` للتبديل بين التجوّل والتحليق، و`O` للفتح التلقائي للأبواب، و`L` للمساقط الأفقية بالأبعاد، و`Esc` للوحة التحكم.
 - داخل المساقط: `D` الأبعاد، و`I` المعلومات، و`M` القياس، و`T` جدول المساحات، و↑ ↓ لتغيير الدور.
 
-الصفحة ملف واحد `index.html` كبير الحجم (نحو 23 ميجابايت عند التحميل)، ويمكن أيضًا فتحه من الجهاز بنقرة مزدوجة دون إنترنت. ويحتاج إلى متصفح حديث يدعم WebGL مثل Chrome أو Edge أو Safari، والإضاءة في المتصفح تقريبية.
+الصفحة ملف واحد `index.html` (نحو 8 ميجابايت عند التحميل، مع نسبة تحميل ظاهرة)، ويمكن أيضًا فتحه من الجهاز بنقرة مزدوجة دون إنترنت. ويحتاج إلى متصفح حديث يدعم WebGL مثل Chrome أو Edge أو Safari، والإضاءة في المتصفح تقريبية.
 
 ## ملاحظة
 
@@ -22,6 +22,7 @@
 
 - التصميم والنموذج: جميع الحقوق محفوظة.
 - مكتبة [three.js](https://threejs.org): رخصة MIT (`LICENSES/three.js-MIT.txt`).
+- مكتبة [meshoptimizer](https://github.com/zeux/meshoptimizer) لضغط النموذج: رخصة MIT (`LICENSES/meshoptimizer-MIT.txt`).
 - خطا Tajawal وInter: رخصة SIL Open Font License 1.1 (`LICENSES/`).
 - خامات ونماذج من [Poly Haven](https://polyhaven.com) و[ambientCG](https://ambientcg.com): رخصة CC0.
 - نماذج أثاث من [ShareTextures](https://www.sharetextures.com): برخصة ShareTextures المجانية.
