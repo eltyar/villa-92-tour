@@ -330,7 +330,7 @@ body[data-view=cost] #app-cost { visibility: visible; }
 #pal-q { flex: 1; min-width: 0; height: 54px; border: 0; background: transparent; color: #fff; font: 500 17px "Tajawal", "Inter", sans-serif; outline: none; }
 #pal-q::placeholder { color: #8495a6; }
 #pal-n { font-size: 12px; color: #8ea0b1; white-space: nowrap; }
-#pal-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; flex: 1; }
+#pal-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; flex: 1 1 auto; min-height: 0; }   /* flex: 1 (a 0% basis) collapsed it in Safari: the dialog has no set height */
 #pal-list .pal-g { padding: 10px 10px 3px; font-size: 12px; font-weight: 700; color: #ffd27a; }
 #pal-list [role=option] { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; align-items: center; padding: 7px 10px; border-radius: 9px; cursor: pointer; }
 #pal-list [role=option] b { font-weight: 500; font-size: 14.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -573,7 +573,10 @@ body[data-view=cost] #app-cost { visibility: visible; }
     return r;
   }
   function hashOf(v) {
-    if (v === 'plans') return '#/plans' + (want.storey ? '/' + want.storey : '');
+    if (v === 'plans') {
+      const lit = app.tour ? app.tour.marked() : [];
+      return '#/plans' + (want.storey ? '/' + want.storey : '') + (lit.length ? '?rooms=' + lit.join(',') : '');
+    }
     if (v === 'cost') return '#/cost' + costSub;
     return '#/tour';
   }
@@ -604,14 +607,16 @@ body[data-view=cost] #app-cost { visibility: visible; }
         openCost();
         if (o.sub) post({ type: 'route', hash: '#' + costSub });
         if (o.item) post({ type: 'open', id: o.item });
-        if (changed) post({ type: 'focus' });
+        if (changed && prev) post({ type: 'focus' });     // a switch, not the page's first view: focus is not moved at load
       } else boot();
       if (app.tour) tourView();
       const a = document.activeElement;                    // a switch from inside a view: focus goes to the new one, not to the body
       if (v === 'plans' && (!a || a === body || a === app.frame || !a.getClientRects().length)) $('floorplan').focus({ preventScroll: true });
       else if (v === 'tour' && a === app.frame) app.frame.blur();   // the tour's keys work at once
     };
-    if (changed && prev && document.startViewTransition && !reduce.matches) document.startViewTransition(apply);
+    if (changed && prev && document.startViewTransition && !reduce.matches) {
+      document.startViewTransition(apply).ready.catch(() => {});   // a quicker switch skips this one's animation: not an error
+    }
     else apply();
   }
   app.go = (v, o) => show(v, o, 'push');
@@ -655,6 +660,7 @@ body[data-view=cost] #app-cost { visibility: visible; }
     const f = app.frame = document.createElement('iframe');
     f.title = TITLES.cost;
     f.src = url + '#' + costSub;
+    f.addEventListener('load', () => URL.revokeObjectURL(url), { once: true });   // the frame keeps its document; it never reloads
     costEl.appendChild(f);
   }
   function post(msg) {
@@ -89538,7 +89544,9 @@ export class FloorPlan {
     this.marked = rooms;
     b.hidden = !rooms;
     if (rooms) b.setAttribute('aria-label', 'إلغاء تمييز ' + rooms.map((r) => r.code).join('، '));
-    if (had || rooms) this.draw();
+    if (!had && !rooms) return;
+    this.draw();
+    if (this.on && this.onView) this.onView(true, this.storeyKey());   // the address names the lit rooms (shell.js)
   }
 
   // ---------------------------------------------------------------- view: px per metre s, plot corner at (ox, oy)
@@ -91020,6 +91028,7 @@ const SLOP = { mouse: 4, touch: 10 };                  // px a press may drift a
 const DOUBLE_TAP = { ms: 300, px: 30 };                // two taps this close fly the drone in (dblclick is a mouse event)
 const ZOOM_TAP = { ms: 500, px: 40 };                  // a second tap this close could zoom the page on iOS
 const HINT_KEY = 'villa92-touch-hint';                 // the first-visit touch guide was closed
+const NAP = 5000;                                      // ms in the cost view before a phone gives back the scene's GPU memory
 
 // The controls follow the hand in use: a finger shows the stick and gesture wording, a mouse (an iPad trackpad too) the keys.
 const root = document.documentElement, touch = () => root.dataset.input === 'touch';
@@ -91045,7 +91054,12 @@ const canvas = renderer.domElement;
 
 const scene = new THREE.Scene();
 scene.fog = new THREE.Fog(0xcfdfea, 60, 260);
-scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+function envMap() {                                    // the generator's own working targets (about 6 MB) go once the map is made
+  const g = new THREE.PMREMGenerator(renderer), map = g.fromScene(new RoomEnvironment(), 0.04).texture;
+  g.dispose();
+  return map;
+}
+scene.environment = envMap();
 const camera = new THREE.PerspectiveCamera(72, innerWidth / innerHeight, 0.06, 600);
 camera.rotation.order = 'YXZ';
 [1, LAYER, RING_LAYER].forEach((l) => camera.layers.enable(l));   // sky dome, grass and leaves, floor ring
@@ -91375,13 +91389,24 @@ planEl.addEventListener('click', (e) => {               // jump to the clicked s
   if (floor === null) return;
   fade(() => { walker.feet.set(x, floor + 0.02, -y); walker.vy = 0; walker.goal = null; }, () => toast(placeName(walker.feet) || 'تم الانتقال'));
 });
-canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); toast('توقّف عرض الرسوم مؤقتًا. إذا لم يعد خلال لحظات، يُرجى تحديث الصفحة', 8000); });
+// A phone or tablet in the cost view gives the whole GPU context back (textures, buffers, shadow map: about 50-80 MB), so a
+// low-memory iPhone does not reload the page; three.js uploads it all again on return (0.3-0.7 s in the tests). Quick looks stay instant.
+let napped = '';                                       // '' awake, 'off' given back on purpose, 'waking' asked back
+function nap(on) {
+  if (on && !napped && GL.getExtension('WEBGL_lose_context')) { napped = 'off'; renderer.forceContextLoss(); }
+  else if (!on && napped === 'off') { napped = 'waking'; renderer.forceContextRestore(); }
+}
+canvas.addEventListener('webglcontextlost', (e) => {
+  e.preventDefault();
+  if (napped === 'waking') setTimeout(() => renderer.forceContextRestore());   // asked back before the loss was out: browsers drop that ask
+  if (!napped) toast('توقّف عرض الرسوم مؤقتًا. إذا لم يعد خلال لحظات، يُرجى تحديث الصفحة', 8000);
+});
 canvas.addEventListener('webglcontextrestored', () => {   // drawn pictures are lost: environment, shadows, mirrors, plan
-  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environment = envMap();
   sun.shadow.needsUpdate = true;
-  if (mirrors) mirrors.reset();
+  if (mirrors) { mirrors.reset(); prime(); }           // before the model is in, the loader primes it all anyway
   layout();                                            // redraws the plan
-  toast('عاد عرض الرسوم');
+  if (napped) napped = ''; else toast('عاد عرض الرسوم');
 });
 function fit() {
   dprMax = fitDpr();
@@ -91448,9 +91473,21 @@ function savePhoto() {                                  // the view with a small
   toast('تم حفظ الصورة');
 }
 
+// Every program built and every mesh uploaded at once (one frame with nothing culled), behind the loader and again after a
+// nap: left to the first frames, they froze the view for seconds on a phone, and again at each new turn of the head.
+function prime() {
+  return Promise.all([daylight.warm(camera), mirrors.warm(camera)]).then(() => {
+    const culled = [];
+    scene.traverse((o) => { if (o.frustumCulled) { o.frustumCulled = false; culled.push(o); } });
+    renderer.render(scene, camera);
+    culled.forEach((o) => { o.frustumCulled = true; });
+  });
+}
+
 // ---------------------------------------------------------------- one frame
 let named = 0;
 function frame(now, dt) {
+  if (GL.isContextLost()) return;                      // waking from a nap: nothing would be drawn, so nothing (a photo) is used up
   timebar.frame(dt);
   if (tween) {
     const t = Math.min(1, (tween.t += dt) / tween.seconds), k = t * t * (3 - 2 * t);
@@ -91517,6 +91554,9 @@ const GPU = GL_INFO ? GL.getParameter(GL_INFO.UNMASKED_RENDERER_WEBGL) : GL.getP
 const tourApi = {                                      // what the shell asks of the tour (shell.js, palette.js, perfhud.js)
   view(v, want) {
     run(v !== 'cost');
+    clearTimeout(nap.timer);
+    if (v !== 'cost') nap(false);
+    else if (HANDHELD) nap.timer = setTimeout(nap, NAP, true);
     if (v === 'tour') showCoach(); else coach.hidden = true;   // how to move belongs to the tour alone
     if (v === 'cost') return;
     if (want.at) walker.set(...want.at);
@@ -91524,11 +91564,12 @@ const tourApi = {                                      // what the shell asks of
     if (v === 'plans') {
       if (!fp.on) floorPlan(true, i);
       else if (i >= 0 && i !== fp.storey) fp.show(i);
-      if (want.codes && want.codes.length) fp.focus(want.codes);
+      if (want.codes) fp.focus(want.codes);           // none named (Back to a plain plan): the lit rooms go too
     } else if (fp.on) floorPlan(false);
   },
   cmd(kind, v) { const f = { mode: setMode, place: goPlace, shot, time: (x) => timebar.preset(x), act }[kind]; if (f) f(v); },
   walkTo(storey, x, y) { const s = site.storeys.find((q) => q[0] === storey); if (s) jumpTo(x, y, s[2]); },
+  marked() { return fp.on && fp.marked ? fp.marked.map((r) => r.code) : []; },   // the lit rooms, for the plan's address
   at() {                                               // where you stand, as walker.set takes it (Blender x, y, floor z, heading, pitch)
     const f = mode === 'walk' || !saved ? walker : saved, deg = THREE.MathUtils.radToDeg;
     return [f.feet.x, -f.feet.z, f.feet.y - 0.05, deg(f.yaw) - 90, deg(f.pitch)].map((v) => +v.toFixed(2));
@@ -91609,13 +91650,7 @@ new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parse(modelBytes(), '', (gltf
   document.fonts.ready.then(() => { timebar.drawCurve(); timebar.apply(); });   // the curve's label uses the embedded fonts
   walker.set(...PLACES.Digit1.slice(1));
   layout();
-  // Every program is built and every mesh uploaded behind the loader (one frame with nothing culled): left to the first
-  // frames, they froze the view for seconds on a phone just after it appeared, and again at each new turn of the head.
-  Promise.all([daylight.warm(camera), mirrors.warm(camera)]).then(() => {
-    const culled = [];
-    scene.traverse((o) => { if (o.frustumCulled) { o.frustumCulled = false; culled.push(o); } });
-    renderer.render(scene, camera);
-    culled.forEach((o) => { o.frustumCulled = true; });
+  prime().then(() => {
     $('loader').classList.add('done');
     setTimeout(() => $('loader').remove(), 600);
     if (zoomed()) toast(ZOOMED, 6000);                  // a zoom a reload kept: its first hint was behind the loader
