@@ -132,10 +132,6 @@
 <polygon points="11.37,-1.20 12.07,-1.20 12.07,-1.90 11.37,-1.90" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="5.00,-6.45 6.80,-6.45 6.80,-7.35 5.00,-7.35" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="7.95,-8.13 10.93,-8.13 10.93,-8.73 7.95,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="8.15,-6.15 10.35,-6.15 10.35,-7.05 8.15,-7.05" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="8.39,-5.69 8.81,-5.69 8.81,-6.11 8.39,-6.11" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="9.04,-5.69 9.46,-5.69 9.46,-6.11 9.04,-6.11" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="9.69,-5.69 10.11,-5.69 10.11,-6.11 9.69,-6.11" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="11.70,-8.23 13.20,-8.23 13.20,-8.73 11.70,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="13.36,-8.13 13.96,-8.13 13.96,-8.73 13.36,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="13.36,-8.13 13.96,-8.13 13.96,-8.73 13.36,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
@@ -237,9 +233,6 @@
 <polyline points="2.50,-8.96 2.62,-9.09" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="3.83,-0.00 2.38,-0.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="2.50,0.06 2.62,-0.06" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="8.18,-8.73 17.80,-8.73 17.80,-6.10" fill="none" stroke="#804514" stroke-width="0.023"/>
-<polyline points="8.24,-8.73 8.23,-8.75 8.22,-8.77 8.21,-8.78 8.19,-8.79 8.18,-8.79 8.16,-8.79 8.14,-8.78 8.13,-8.77 8.12,-8.75 8.12,-8.73 8.12,-8.71 8.13,-8.69 8.14,-8.68 8.16,-8.67 8.18,-8.67 8.19,-8.67 8.21,-8.68 8.22,-8.69 8.23,-8.71 8.24,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
-<polyline points="10.40,-1.80 8.23,-1.80 8.23,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="8.70,-8.73 17.80,-8.73 17.80,-6.10" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="8.76,-8.73 8.76,-8.75 8.75,-8.77 8.74,-8.78 8.72,-8.79 8.70,-8.79 8.68,-8.79 8.66,-8.78 8.65,-8.77 8.64,-8.75 8.64,-8.73 8.64,-8.71 8.65,-8.69 8.66,-8.68 8.68,-8.67 8.70,-8.67 8.72,-8.67 8.74,-8.68 8.75,-8.69 8.76,-8.71 8.76,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="10.40,-1.80 8.75,-1.80 8.75,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
@@ -341,7 +334,6 @@
 <text x="2.86" y="-4.47" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">111</text>
 <text x="2.86" y="-7.02" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">397</text>
 <text x="2.36" y="-4.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">902</text>
-<text x="8.29" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">DW Ø40</text>
 <text x="8.82" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">KS Ø50</text>
 <text x="12.19" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">BAS Ø40</text>
 <text x="12.94" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">BAS Ø40</text>
