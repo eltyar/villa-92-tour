@@ -90571,9 +90571,10 @@ function tune(m, panes) {                              // per-material fixes, on
   if (m.transmission > 0) m.transmission = 0;         // glass and sheers are blended; transmission would add a full extra render pass
   if (/glass/i.test(m.name) && !/neighbo|black/i.test(m.name)) {
     const obscure = /obscure/i.test(m.name);           // bath and shaft panes: milky, nothing shows through them
-    Object.assign(m, { transparent: true, opacity: obscure ? 0.88 : 0.16, depthWrite: false, roughness: obscure ? 0.9 : 0.03,
-                       metalness: 0.0, transmission: 0 });
-    m.color.set(obscure ? 0xe8eceb : 0xbfd6d8);
+    const mirror = /reflective/i.test(m.name);         // facade windows: grey reflective outer pane (study 13.1.13)
+    Object.assign(m, { transparent: true, opacity: obscure ? 0.88 : mirror ? 0.56 : 0.16, depthWrite: false,
+                       roughness: obscure ? 0.9 : 0.03, metalness: mirror ? 0.85 : 0.0, transmission: 0 });
+    m.color.set(obscure ? 0xe8eceb : mirror ? 0x8a959b : 0xbfd6d8);
     if (m.emissive && !/railing/i.test(m.name)) panes.push(m);   // window panes glow with the lit room behind; guards do not
   } else if (/mirror/i.test(m.name)) {
     Object.assign(m, { metalness: 1.0, roughness: 0.04 });
