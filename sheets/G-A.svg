@@ -65,7 +65,7 @@
 <polyline points="19.95,-3.80 19.95,-4.65" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polyline points="16.75,-5.01 16.75,-4.01" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polyline points="16.75,-4.01 16.65,-4.01 16.55,-4.03 16.46,-4.05 16.37,-4.09 16.28,-4.13 16.19,-4.18 16.12,-4.24 16.04,-4.30 15.98,-4.38 15.92,-4.45 15.87,-4.54 15.83,-4.63 15.79,-4.72 15.77,-4.81 15.75,-4.91 15.75,-5.01" fill="none" stroke="#000000" stroke-width="0.009"/>
-<polyline points="15.26,-8.93 16.46,-8.93" fill="none" stroke="#4c4c4c" stroke-width="0.007" stroke-dasharray="0.060 0.040"/>
+<polyline points="17.91,-8.93 19.11,-8.93" fill="none" stroke="#4c4c4c" stroke-width="0.007" stroke-dasharray="0.060 0.040"/>
 <polyline points="7.79,-0.55 6.99,-0.55" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polyline points="6.99,-0.55 6.99,-0.63 7.01,-0.71 7.02,-0.78 7.05,-0.86 7.08,-0.93 7.12,-0.99 7.17,-1.06 7.22,-1.12 7.28,-1.17 7.35,-1.22 7.41,-1.26 7.48,-1.29 7.56,-1.32 7.63,-1.33 7.71,-1.35 7.79,-1.35" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polyline points="7.79,-5.02 6.89,-5.02" fill="none" stroke="#000000" stroke-width="0.009"/>
@@ -111,6 +111,7 @@
 <polygon points="15.72,-7.27 16.02,-7.27 16.02,-7.57 15.72,-7.57" fill="none" stroke="#333333" stroke-width="0.007"/>
 <polygon points="16.02,-7.15 17.15,-7.15 17.15,-7.45 16.02,-7.45" fill="none" stroke="#333333" stroke-width="0.007"/>
 <polygon points="17.15,-5.30 17.60,-5.30 17.60,-5.60 17.15,-5.60" fill="none" stroke="#333333" stroke-width="0.007"/>
+<polygon points="15.79,-8.73 16.95,-8.73 16.95,-8.93 15.79,-8.93" fill="none" stroke="#333333" stroke-width="0.007"/>
 <polyline points="20.14,-5.66 20.14,-9.00" fill="none" stroke="#333333" stroke-width="0.007"/>
 <polyline points="20.44,-5.66 20.44,-9.00" fill="none" stroke="#333333" stroke-width="0.007"/>
 <polyline points="19.95,-6.37 18.85,-6.37" fill="none" stroke="#000000" stroke-width="0.009"/>
@@ -157,10 +158,10 @@
 <polyline points="11.96,-9.44 12.04,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
 <polyline points="14.00,-9.10 14.00,-9.55" fill="none" stroke="#000000" stroke-width="0.007"/>
 <polyline points="13.96,-9.44 14.04,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
-<polyline points="15.26,-9.10 15.26,-9.55" fill="none" stroke="#000000" stroke-width="0.007"/>
-<polyline points="15.22,-9.44 15.30,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
-<polyline points="16.46,-9.10 16.46,-9.55" fill="none" stroke="#000000" stroke-width="0.007"/>
-<polyline points="16.42,-9.44 16.50,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
+<polyline points="17.91,-9.10 17.91,-9.55" fill="none" stroke="#000000" stroke-width="0.007"/>
+<polyline points="17.88,-9.44 17.95,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
+<polyline points="19.11,-9.10 19.11,-9.55" fill="none" stroke="#000000" stroke-width="0.007"/>
+<polyline points="19.07,-9.44 19.15,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
 <polyline points="20.02,-9.10 20.02,-9.55" fill="none" stroke="#000000" stroke-width="0.007"/>
 <polyline points="19.98,-9.44 20.06,-9.51" fill="none" stroke="#000000" stroke-width="0.007"/>
 <polyline points="4.06,-9.83 20.00,-9.83" fill="none" stroke="#000000" stroke-width="0.007"/>
@@ -418,6 +419,7 @@
 <polyline points="2.26,-9.00 2.25,-9.05 2.23,-9.10 2.20,-9.14 2.16,-9.17 2.11,-9.19 2.06,-9.20 2.01,-9.19 1.96,-9.17 1.92,-9.14 1.89,-9.10 1.87,-9.05 1.86,-9.00 1.87,-8.95 1.89,-8.90 1.92,-8.86 1.96,-8.83 2.01,-8.81 2.06,-8.80 2.11,-8.81 2.16,-8.83 2.20,-8.86 2.23,-8.90 2.25,-8.95 2.26,-9.00" fill="none" stroke="#737373" stroke-width="0.007" stroke-dasharray="0.250 0.050 0.030 0.050"/>
 <polyline points="22.20,-9.00 22.19,-9.05 22.17,-9.10 22.14,-9.14 22.10,-9.17 22.05,-9.19 22.00,-9.20 21.95,-9.19 21.90,-9.17 21.86,-9.14 21.83,-9.10 21.81,-9.05 21.80,-9.00 21.81,-8.95 21.83,-8.90 21.86,-8.86 21.90,-8.83 21.95,-8.81 22.00,-8.80 22.05,-8.81 22.10,-8.83 22.14,-8.86 22.17,-8.90 22.19,-8.95 22.20,-9.00" fill="none" stroke="#737373" stroke-width="0.007" stroke-dasharray="0.250 0.050 0.030 0.050"/>
 <text x="17.38" y="-5.80" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.042" paint-order="stroke">لوحة خدمات</text>
+<text x="16.37" y="-8.51" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.042" paint-order="stroke">عدادات الكهرباء (تجويف قائم)</text>
 <text x="18.27" y="-6.58" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">صاعد</text>
 <text x="18.27" y="-6.22" font-size="0.163" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.045" paint-order="stroke">5 × 17 سم، نائمة 30</text>
 <text x="16.75" y="-6.85" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.052" paint-order="stroke">بسطة المدخل ‎+1.20</text>
@@ -431,9 +433,9 @@
 <text x="10.00" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">160</text>
 <text x="11.40" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">120</text>
 <text x="13.00" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">200</text>
-<text x="14.63" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">126</text>
-<text x="15.86" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">120</text>
-<text x="18.24" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">356.5</text>
+<text x="15.96" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">391.5</text>
+<text x="18.52" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">120</text>
+<text x="19.57" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">91</text>
 <text x="5.70" y="-9.91" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">327</text>
 <text x="8.68" y="-9.91" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">270</text>
 <text x="10.79" y="-9.91" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">152</text>
@@ -552,7 +554,7 @@
 <text x="4.60" y="-6.90" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
 <text x="10.00" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
 <text x="13.00" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش14</text>
-<text x="15.86" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش7</text>
+<text x="18.52" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش7</text>
 <text x="9.67" y="-1.02" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش3</text>
 <text x="9.67" y="-2.85" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش3</text>
 <text x="17.65" y="-2.82" font-size="0.163" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.045" paint-order="stroke">G1  صالة الاستقبال</text>
