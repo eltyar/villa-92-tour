@@ -15,9 +15,9 @@
 <polygon points="11.09,-6.15 11.69,-6.15 11.69,-6.85 11.09,-6.85" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polyline points="11.09,-6.15 11.69,-6.85" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="11.09,-6.20 11.82,-6.20 11.82,-6.80 11.09,-6.80" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
-<polygon points="11.09,-6.85 11.69,-6.85 11.69,-7.45 11.09,-7.45" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="11.09,-6.85 11.69,-7.45" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="11.09,-7.45 11.69,-7.45 11.69,-8.13 11.09,-8.13" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="11.09,-6.85 11.69,-6.85 11.69,-7.53 11.09,-7.53" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="11.09,-7.53 11.69,-7.53 11.69,-8.13 11.09,-8.13" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="11.09,-7.53 11.69,-8.13" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="11.34,-8.13 11.74,-8.13 11.74,-8.73 11.34,-8.73" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="11.74,-8.13 12.34,-8.13 12.34,-8.73 11.74,-8.73" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="12.34,-8.13 13.14,-8.13 13.14,-8.73 12.34,-8.73" fill="none" stroke="#595959" stroke-width="0.003"/>
@@ -31,15 +31,14 @@
 <polygon points="13.94,-8.12 14.54,-8.12 14.54,-8.13 13.94,-8.13" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="12.99,-5.47 13.49,-5.47 13.49,-6.07 12.99,-6.07" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="13.49,-5.47 14.36,-5.47 14.36,-6.07 13.49,-6.07" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="11.09,-7.45 11.44,-7.45 11.44,-8.13 11.09,-8.13" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
+<polygon points="11.09,-6.85 11.44,-6.85 11.44,-7.53 11.09,-7.53" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
 <polygon points="11.36,-8.38 11.98,-8.38 11.98,-8.73 11.36,-8.73" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
-<polygon points="14.19,-6.09 14.54,-6.09 14.54,-7.52 14.19,-7.52" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
-<polygon points="14.19,-8.13 14.54,-8.13 14.54,-8.73 14.19,-8.73" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
+<polygon points="14.19,-6.09 14.54,-6.09 14.54,-6.92 14.19,-6.92" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
+<polygon points="14.19,-7.52 14.54,-7.52 14.54,-8.73 14.19,-8.73" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
 <polygon points="12.99,-5.19 14.36,-5.19 14.36,-5.47 12.99,-5.47" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="12.95,-5.17 14.36,-5.17 14.36,-6.09 12.95,-6.09" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polygon points="12.95,-5.17 12.99,-5.17 12.99,-6.09 12.95,-6.09" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polygon points="14.36,-5.72 14.54,-5.72 14.54,-6.09 14.36,-6.09" fill="none" stroke="#000000" stroke-width="0.009"/>
-<polygon points="13.51,-5.60 13.79,-5.60 13.79,-5.66 13.51,-5.66" fill="none" stroke="#d91414" stroke-width="0.006"/>
 <polyline points="14.14,-5.84 14.14,-5.86 14.12,-5.89 14.11,-5.90 14.08,-5.92 14.06,-5.92 14.04,-5.92 14.01,-5.90 14.00,-5.89 13.98,-5.86 13.98,-5.84" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="13.96,-5.84 14.16,-5.84" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="14.14,-5.54 14.14,-5.56 14.12,-5.59 14.11,-5.60 14.08,-5.62 14.06,-5.62 14.04,-5.62 14.01,-5.60 14.00,-5.59 13.98,-5.56 13.98,-5.54" fill="none" stroke="#ed7300" stroke-width="0.006"/>
@@ -48,31 +47,31 @@
 <polyline points="11.09,-5.85 11.09,-5.65" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="11.09,-6.42 11.11,-6.42 11.14,-6.44 11.15,-6.45 11.17,-6.48 11.17,-6.50 11.17,-6.52 11.15,-6.55 11.14,-6.56 11.11,-6.58 11.09,-6.58" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="11.09,-6.60 11.09,-6.40" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="11.09,-7.07 11.11,-7.07 11.14,-7.09 11.15,-7.10 11.17,-7.13 11.17,-7.15 11.17,-7.17 11.15,-7.20 11.14,-7.21 11.11,-7.23 11.09,-7.23" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="11.09,-7.25 11.09,-7.05" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="11.09,-7.07 11.11,-7.07 11.14,-7.09 11.15,-7.10 11.17,-7.13 11.17,-7.15 11.17,-7.17 11.15,-7.20 11.14,-7.21 11.11,-7.23 11.09,-7.23" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="11.09,-7.25 11.09,-7.05" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="11.09,-7.75 11.11,-7.75 11.14,-7.77 11.15,-7.78 11.17,-7.81 11.17,-7.83 11.17,-7.85 11.15,-7.88 11.14,-7.89 11.11,-7.91 11.09,-7.91" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="11.09,-7.93 11.09,-7.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="11.09,-7.75 11.11,-7.75 11.14,-7.77 11.15,-7.78 11.17,-7.81 11.17,-7.83 11.17,-7.85 11.15,-7.88 11.14,-7.89 11.11,-7.91 11.09,-7.91" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="11.09,-7.93 11.09,-7.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="12.41,-8.73 12.41,-8.71 12.43,-8.68 12.44,-8.67 12.47,-8.65 12.49,-8.65 12.51,-8.65 12.54,-8.67 12.55,-8.68 12.57,-8.71 12.57,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="12.59,-8.73 12.39,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="12.66,-8.73 12.66,-8.71 12.68,-8.68 12.69,-8.67 12.72,-8.65 12.74,-8.65 12.76,-8.65 12.79,-8.67 12.80,-8.68 12.82,-8.71 12.82,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="12.84,-8.73 12.64,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="13.82,-8.64 13.82,-8.67 13.80,-8.69 13.79,-8.71 13.76,-8.72 13.74,-8.72 13.72,-8.72 13.69,-8.71 13.68,-8.69 13.66,-8.67 13.66,-8.64 13.66,-8.62 13.68,-8.59 13.69,-8.58 13.72,-8.57 13.74,-8.56 13.76,-8.57 13.79,-8.58 13.80,-8.59 13.82,-8.62 13.82,-8.64" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
-<polyline points="14.54,-7.90 14.52,-7.90 14.49,-7.88 14.48,-7.87 14.46,-7.84 14.46,-7.82 14.46,-7.80 14.48,-7.77 14.49,-7.76 14.52,-7.74 14.54,-7.74" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-7.72 14.54,-7.92" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-8.15 14.52,-8.15 14.49,-8.13 14.48,-8.12 14.46,-8.09 14.46,-8.07 14.46,-8.05 14.48,-8.02 14.49,-8.01 14.52,-7.99 14.54,-7.99" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-7.97 14.54,-8.17" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-7.90 14.52,-7.90 14.49,-7.88 14.48,-7.87 14.46,-7.84 14.46,-7.82 14.46,-7.80 14.48,-7.77 14.49,-7.76 14.52,-7.74 14.54,-7.74" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-7.72 14.54,-7.92" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.30 14.52,-7.30 14.49,-7.28 14.48,-7.27 14.46,-7.24 14.46,-7.22 14.46,-7.20 14.48,-7.17 14.49,-7.16 14.52,-7.14 14.54,-7.14" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.12 14.54,-7.32" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.55 14.52,-7.55 14.49,-7.53 14.48,-7.52 14.46,-7.49 14.46,-7.47 14.46,-7.45 14.48,-7.42 14.49,-7.41 14.52,-7.39 14.54,-7.39" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.37 14.54,-7.57" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.30 14.52,-7.30 14.49,-7.28 14.48,-7.27 14.46,-7.24 14.46,-7.22 14.46,-7.20 14.48,-7.17 14.49,-7.16 14.52,-7.14 14.54,-7.14" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.12 14.54,-7.32" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="14.36,-5.40 14.34,-5.40 14.31,-5.38 14.30,-5.37 14.28,-5.34 14.28,-5.32 14.28,-5.30 14.30,-5.27 14.31,-5.26 14.34,-5.24 14.36,-5.24" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="14.36,-5.22 14.36,-5.42" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="11.09,-7.63 11.11,-7.64 11.14,-7.65 11.15,-7.67 11.17,-7.69 11.17,-7.71 11.17,-7.74 11.15,-7.76 11.14,-7.78 11.11,-7.79 11.09,-7.79" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="11.09,-7.82 11.09,-7.61" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="11.09,-7.11 11.11,-7.11 11.14,-7.13 11.15,-7.14 11.17,-7.17 11.17,-7.19 11.17,-7.21 11.15,-7.24 11.14,-7.25 11.11,-7.27 11.09,-7.27" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="11.09,-7.29 11.09,-7.09" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="11.62,-8.73 11.62,-8.71 11.63,-8.68 11.65,-8.67 11.67,-8.65 11.70,-8.65 11.72,-8.65 11.74,-8.67 11.76,-8.68 11.77,-8.71 11.78,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="11.80,-8.73 11.59,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-6.60 14.52,-6.60 14.49,-6.59 14.48,-6.57 14.46,-6.55 14.46,-6.52 14.46,-6.50 14.48,-6.47 14.49,-6.46 14.52,-6.45 14.54,-6.44" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-6.42 14.54,-6.63" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-7.17 14.52,-7.16 14.49,-7.15 14.48,-7.13 14.46,-7.11 14.46,-7.09 14.46,-7.06 14.48,-7.04 14.49,-7.02 14.52,-7.01 14.54,-7.01" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="14.54,-6.98 14.54,-7.19" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-6.58 14.52,-6.58 14.49,-6.57 14.48,-6.55 14.46,-6.53 14.46,-6.50 14.46,-6.48 14.48,-6.46 14.49,-6.44 14.52,-6.43 14.54,-6.42" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-6.40 14.54,-6.61" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.91 14.52,-7.90 14.49,-7.89 14.48,-7.87 14.46,-7.85 14.46,-7.83 14.46,-7.80 14.48,-7.78 14.49,-7.76 14.52,-7.75 14.54,-7.75" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="14.54,-7.72 14.54,-7.93" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="12.60,-6.95 12.59,-6.97 12.58,-7.00 12.56,-7.01 12.54,-7.03 12.52,-7.03 12.49,-7.03 12.47,-7.01 12.45,-7.00 12.44,-6.97 12.44,-6.95 12.44,-6.93 12.45,-6.90 12.47,-6.89 12.49,-6.87 12.52,-6.87 12.54,-6.87 12.56,-6.89 12.58,-6.90 12.59,-6.93 12.60,-6.95" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
 <polyline points="13.39,-6.55 13.39,-6.57 13.38,-6.60 13.36,-6.61 13.34,-6.63 13.31,-6.63 13.29,-6.63 13.27,-6.61 13.25,-6.60 13.24,-6.57 13.23,-6.55 13.24,-6.53 13.25,-6.50 13.27,-6.49 13.29,-6.47 13.31,-6.47 13.34,-6.47 13.36,-6.49 13.38,-6.50 13.39,-6.53 13.39,-6.55" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
 <polyline points="12.86,-8.73 12.86,-8.71 12.88,-8.68 12.89,-8.67 12.92,-8.65 12.94,-8.65 12.96,-8.65 12.99,-8.67 13.00,-8.68 13.02,-8.71 13.02,-8.73" fill="none" stroke="#ed7300" stroke-width="0.006"/>
@@ -209,8 +208,7 @@
 <polyline points="22.07,-5.91 22.10,-5.94" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polygon points="22.09,-6.10 22.69,-6.10 22.69,-6.96 22.09,-6.96" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polyline points="22.09,-6.22 22.69,-6.22" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="22.09,-6.46 22.69,-6.46" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="22.09,-6.71 22.69,-6.71" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="22.09,-6.58 22.69,-6.58" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="22.09,-6.96 22.69,-6.96 22.69,-7.00 22.09,-7.00" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polyline points="22.09,-5.92 22.69,-5.92" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="22.09,-6.08 22.09,-5.90" fill="none" stroke="#000000" stroke-width="0.003"/>
@@ -219,7 +217,8 @@
 <polyline points="22.67,-5.91 22.70,-5.94" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polygon points="22.69,-6.10 23.29,-6.10 23.29,-6.96 22.69,-6.96" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polyline points="22.69,-6.22 23.29,-6.22" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="22.69,-6.58 23.29,-6.58" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="22.69,-6.46 23.29,-6.46" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="22.69,-6.71 23.29,-6.71" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="22.69,-6.96 23.29,-6.96 23.29,-7.00 22.69,-7.00" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polyline points="22.69,-5.92 23.29,-5.92" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="22.69,-6.08 22.69,-5.90" fill="none" stroke="#000000" stroke-width="0.003"/>
@@ -229,10 +228,10 @@
 <polygon points="23.29,-6.10 23.30,-6.10 23.30,-6.96 23.29,-6.96" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polyline points="23.29,-6.22 23.30,-6.22" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="23.29,-6.96 23.30,-6.96 23.30,-7.00 23.29,-7.00" fill="none" stroke="#000000" stroke-width="0.009"/>
-<polygon points="21.26,-7.60 22.69,-7.60 22.69,-8.40 21.26,-8.40" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="23.30,-7.60 23.90,-7.60 23.90,-8.40 23.30,-8.40" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="22.69,-7.75 23.29,-7.75 23.29,-7.82 22.69,-7.82" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="22.85,-7.82 23.13,-7.82 23.13,-8.40 22.85,-8.40" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="21.26,-7.60 22.09,-7.60 22.09,-8.40 21.26,-8.40" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="22.69,-7.60 23.90,-7.60 23.90,-8.40 22.69,-8.40" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="22.09,-7.75 22.69,-7.75 22.69,-7.82 22.09,-7.82" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="22.25,-7.82 22.53,-7.82 22.53,-8.40 22.25,-8.40" fill="none" stroke="#595959" stroke-width="0.003"/>
 <polygon points="21.26,-8.40 23.90,-8.40 23.90,-8.65 21.26,-8.65" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
 <polyline points="20.16,-6.10 20.16,-6.22" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="20.31,-6.10 20.14,-6.10" fill="none" stroke="#000000" stroke-width="0.003"/>
@@ -277,29 +276,29 @@
 <polyline points="12.71,-1.16 12.74,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="13.42,-1.33 13.42,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="13.40,-1.16 13.44,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polygon points="12.12,-1.35 12.72,-1.35 12.72,-3.65 12.12,-3.65" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="12.12,-1.47 12.72,-1.47" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="12.12,-2.07 12.72,-2.07" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="12.12,-2.69 12.72,-2.69" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="12.12,-3.09 12.72,-3.09" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="12.12,-1.17 12.72,-1.17" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polyline points="12.12,-1.33 12.12,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polyline points="12.11,-1.16 12.14,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
+<polygon points="12.04,-1.35 12.72,-1.35 12.72,-2.21 12.04,-2.21" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="12.04,-1.47 12.72,-1.47" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="12.04,-1.71 12.72,-1.71" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="12.04,-1.96 12.72,-1.96" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="12.04,-2.21 12.72,-2.21 12.72,-2.25 12.04,-2.25" fill="none" stroke="#000000" stroke-width="0.009"/>
+<polyline points="12.04,-1.17 12.72,-1.17" fill="none" stroke="#000000" stroke-width="0.003"/>
+<polyline points="12.04,-1.33 12.04,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
+<polyline points="12.02,-1.16 12.05,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="12.72,-1.33 12.72,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="12.71,-1.16 12.74,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polygon points="11.44,-1.35 12.12,-1.35 12.12,-2.21 11.44,-2.21" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="11.44,-1.47 12.12,-1.47" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="11.44,-1.71 12.12,-1.71" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polyline points="11.44,-1.96 12.12,-1.96" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="11.44,-2.21 12.12,-2.21 12.12,-2.25 11.44,-2.25" fill="none" stroke="#000000" stroke-width="0.009"/>
-<polyline points="11.44,-1.17 12.12,-1.17" fill="none" stroke="#000000" stroke-width="0.003"/>
+<polygon points="11.44,-1.35 12.04,-1.35 12.04,-3.65 11.44,-3.65" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="11.44,-1.47 12.04,-1.47" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="11.44,-2.07 12.04,-2.07" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="11.44,-2.69 12.04,-2.69" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="11.44,-3.09 12.04,-3.09" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polyline points="11.44,-1.17 12.04,-1.17" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="11.44,-1.33 11.44,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="11.42,-1.16 11.46,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polyline points="12.12,-1.33 12.12,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polyline points="12.11,-1.16 12.14,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
-<polygon points="11.44,-2.85 12.12,-2.85 12.12,-3.65 11.44,-3.65" fill="none" stroke="#595959" stroke-width="0.003"/>
-<polygon points="12.12,-3.65 14.22,-3.65 14.22,-3.90 12.12,-3.90" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
-<polygon points="11.44,-3.65 12.12,-3.65 12.12,-3.90 11.44,-3.90" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
+<polyline points="12.04,-1.33 12.04,-1.15" fill="none" stroke="#000000" stroke-width="0.003"/>
+<polyline points="12.02,-1.16 12.05,-1.19" fill="none" stroke="#000000" stroke-width="0.003"/>
+<polygon points="12.04,-2.85 12.72,-2.85 12.72,-3.65 12.04,-3.65" fill="none" stroke="#595959" stroke-width="0.003"/>
+<polygon points="11.44,-3.65 14.22,-3.65 14.22,-3.90 11.44,-3.90" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
+<polygon points="12.04,-3.65 12.72,-3.65 12.72,-3.90 12.04,-3.90" fill="none" stroke="#4c4c4c" stroke-width="0.004" stroke-dasharray="0.030 0.020"/>
 <polyline points="10.66,-1.35 10.66,-1.47" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="10.81,-1.35 10.64,-1.35" fill="none" stroke="#000000" stroke-width="0.003"/>
 <polyline points="10.64,-1.34 10.68,-1.37" fill="none" stroke="#000000" stroke-width="0.003"/>
@@ -412,17 +411,16 @@
 <polyline points="24.17,-3.55 24.17,-3.58 24.15,-3.60 24.14,-3.62 24.11,-3.63 24.09,-3.63 24.07,-3.63 24.04,-3.62 24.03,-3.60 24.01,-3.58 24.01,-3.55 24.01,-3.53 24.03,-3.51 24.04,-3.49 24.07,-3.48 24.09,-3.47 24.11,-3.48 24.14,-3.49 24.15,-3.51 24.17,-3.53 24.17,-3.55" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
 <polyline points="24.17,-3.38 24.17,-3.40 24.15,-3.42 24.14,-3.44 24.11,-3.45 24.09,-3.46 24.07,-3.45 24.04,-3.44 24.03,-3.42 24.01,-3.40 24.01,-3.38 24.01,-3.35 24.03,-3.33 24.04,-3.31 24.07,-3.30 24.09,-3.30 24.11,-3.30 24.14,-3.31 24.15,-3.33 24.17,-3.35 24.17,-3.38" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
 <polyline points="24.17,-3.20 24.17,-3.23 24.15,-3.25 24.14,-3.27 24.11,-3.28 24.09,-3.28 24.07,-3.28 24.04,-3.27 24.03,-3.25 24.01,-3.23 24.01,-3.20 24.01,-3.18 24.03,-3.16 24.04,-3.14 24.07,-3.13 24.09,-3.12 24.11,-3.13 24.14,-3.14 24.15,-3.16 24.17,-3.18 24.17,-3.20" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
-<polygon points="23.95,-3.00 24.23,-3.00 24.23,-3.06 23.95,-3.06" fill="none" stroke="#d91414" stroke-width="0.006"/>
+<polyline points="24.17,-3.03 24.17,-3.05 24.15,-3.07 24.14,-3.09 24.11,-3.10 24.09,-3.11 24.07,-3.10 24.04,-3.09 24.03,-3.07 24.01,-3.05 24.01,-3.03" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="23.99,-3.03 24.19,-3.03" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="24.17,-2.85 24.17,-2.88 24.15,-2.90 24.14,-2.92 24.11,-2.93 24.09,-2.93 24.07,-2.93 24.04,-2.92 24.03,-2.90 24.01,-2.88 24.01,-2.85" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="23.99,-2.85 24.19,-2.85" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="24.17,-2.68 24.17,-2.70 24.15,-2.72 24.14,-2.74 24.11,-2.75 24.09,-2.76 24.07,-2.75 24.04,-2.74 24.03,-2.72 24.01,-2.70 24.01,-2.68" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="23.99,-2.68 24.19,-2.68" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="24.17,-2.50 24.17,-2.53 24.15,-2.55 24.14,-2.57 24.11,-2.58 24.09,-2.58 24.07,-2.58 24.04,-2.57 24.03,-2.55 24.01,-2.53 24.01,-2.50" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="23.99,-2.50 24.19,-2.50" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <text x="11.39" y="-5.75" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W1</text>
 <text x="11.39" y="-6.50" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W2</text>
-<text x="11.39" y="-7.15" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W3</text>
-<text x="11.39" y="-7.79" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W4</text>
+<text x="11.39" y="-7.19" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W3</text>
+<text x="11.39" y="-7.83" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W4</text>
 <text x="11.54" y="-8.43" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">N1</text>
 <text x="12.04" y="-8.43" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">N2</text>
 <text x="12.74" y="-8.43" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">N3</text>
@@ -439,19 +437,19 @@
 <text x="14.24" y="-5.67" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
 <text x="11.27" y="-5.88" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="11.27" y="-6.63" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
-<text x="11.27" y="-7.28" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
-<text x="11.27" y="-7.28" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="11.27" y="-7.96" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="11.27" y="-7.96" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="12.67" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="12.92" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="13.92" y="-8.77" font-size="0.094" fill="#8026b2" direction="rtl" dominant-baseline="central">G</text>
-<text x="14.72" y="-7.95" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
-<text x="14.72" y="-8.20" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
-<text x="14.72" y="-7.95" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="14.72" y="-7.35" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="14.72" y="-7.60" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="14.72" y="-7.35" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="14.54" y="-5.45" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
-<text x="11.27" y="-7.84" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
+<text x="11.27" y="-7.32" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
 <text x="11.87" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
-<text x="14.72" y="-6.65" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
-<text x="14.72" y="-7.21" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
+<text x="14.72" y="-6.63" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
+<text x="14.72" y="-7.95" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
 <text x="12.69" y="-7.08" font-size="0.094" fill="#8026b2" direction="rtl" dominant-baseline="central">H</text>
 <text x="13.49" y="-6.68" font-size="0.094" fill="#8026b2" direction="rtl" dominant-baseline="central">CO</text>
 <text x="13.12" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
@@ -502,10 +500,10 @@
 <text x="13.82" y="-1.12" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">80</text>
 <text x="13.07" y="-2.40" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W2</text>
 <text x="13.07" y="-1.12" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">70</text>
-<text x="12.42" y="-2.40" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W3</text>
-<text x="12.42" y="-1.12" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">60</text>
-<text x="11.78" y="-1.85" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W4</text>
-<text x="11.78" y="-1.12" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">68</text>
+<text x="12.38" y="-1.85" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W3</text>
+<text x="12.38" y="-1.12" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">68</text>
+<text x="11.74" y="-2.40" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W4</text>
+<text x="11.74" y="-1.12" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">60</text>
 <text x="12.62" y="-3.97" font-size="0.065" fill="#000000" direction="rtl" dominant-baseline="central">المتقطع أعلى: صندوق جبس حتى السقف يخفي مجرى الشفاط</text>
 <text x="10.61" y="-1.41" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">12</text>
 <text x="10.61" y="-1.84" font-size="0.062" fill="#000000" direction="rtl" dominant-baseline="central">74</text>
@@ -538,13 +536,12 @@
 <text x="23.29" y="-3.38" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">كاشف تسرب البوتاجاز (قرب الأرض)</text>
 <text x="24.27" y="-3.33" font-size="0.094" fill="#8026b2" direction="rtl" dominant-baseline="central">H</text>
 <text x="23.29" y="-3.20" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">كاشف حرارة (المطبخ)</text>
-<text x="23.29" y="-3.03" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">تغذية شريط LED في الكرانيش</text>
-<text x="24.27" y="-2.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
-<text x="23.29" y="-2.85" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">نقطة جهاز: ثلاجة، فرن، غسالة أطباق، ميكروويف، موقد</text>
-<text x="24.27" y="-2.81" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
-<text x="23.29" y="-2.68" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح السخان ثنائي القطب</text>
-<text x="24.27" y="-2.63" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
-<text x="23.29" y="-2.50" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">بريزة بنك المطبخ</text>
-<text x="23.29" y="-2.33" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">المتقطع في المسقط: خزائن علوية أو جهاز بارز</text>
-<text x="23.29" y="-2.15" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">الخط القطري: وحدة طولية حتى 230</text>
+<text x="24.27" y="-3.16" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="23.29" y="-3.03" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">نقطة جهاز: ثلاجة، فرن، غسالة أطباق، ميكروويف، موقد</text>
+<text x="24.27" y="-2.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
+<text x="23.29" y="-2.85" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح السخان ثنائي القطب</text>
+<text x="24.27" y="-2.81" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
+<text x="23.29" y="-2.68" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">بريزة بنك المطبخ</text>
+<text x="23.29" y="-2.50" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">المتقطع في المسقط: خزائن علوية أو جهاز بارز</text>
+<text x="23.29" y="-2.33" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">الخط القطري: وحدة طولية حتى 230</text>
 </svg>

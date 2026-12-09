@@ -37,7 +37,6 @@
 <polygon points="12.95,-5.17 14.36,-5.17 14.36,-6.09 12.95,-6.09" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polygon points="12.95,-5.17 12.99,-5.17 12.99,-6.09 12.95,-6.09" fill="none" stroke="#000000" stroke-width="0.009"/>
 <polygon points="14.36,-5.72 14.54,-5.72 14.54,-6.09 14.36,-6.09" fill="none" stroke="#000000" stroke-width="0.009"/>
-<polygon points="13.51,-5.60 13.79,-5.60 13.79,-5.66 13.51,-5.66" fill="none" stroke="#d91414" stroke-width="0.006"/>
 <polyline points="14.14,-5.84 14.14,-5.86 14.12,-5.89 14.11,-5.90 14.08,-5.92 14.06,-5.92 14.04,-5.92 14.01,-5.90 14.00,-5.89 13.98,-5.86 13.98,-5.84" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="13.96,-5.84 14.16,-5.84" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="14.14,-5.54 14.14,-5.56 14.12,-5.59 14.11,-5.60 14.08,-5.62 14.06,-5.62 14.04,-5.62 14.01,-5.60 14.00,-5.59 13.98,-5.56 13.98,-5.54" fill="none" stroke="#ed7300" stroke-width="0.006"/>
@@ -410,13 +409,12 @@
 <polyline points="24.17,-3.55 24.17,-3.58 24.15,-3.60 24.14,-3.62 24.11,-3.63 24.09,-3.63 24.07,-3.63 24.04,-3.62 24.03,-3.60 24.01,-3.58 24.01,-3.55 24.01,-3.53 24.03,-3.51 24.04,-3.49 24.07,-3.48 24.09,-3.47 24.11,-3.48 24.14,-3.49 24.15,-3.51 24.17,-3.53 24.17,-3.55" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
 <polyline points="24.17,-3.38 24.17,-3.40 24.15,-3.42 24.14,-3.44 24.11,-3.45 24.09,-3.46 24.07,-3.45 24.04,-3.44 24.03,-3.42 24.01,-3.40 24.01,-3.38 24.01,-3.35 24.03,-3.33 24.04,-3.31 24.07,-3.30 24.09,-3.30 24.11,-3.30 24.14,-3.31 24.15,-3.33 24.17,-3.35 24.17,-3.38" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
 <polyline points="24.17,-3.20 24.17,-3.23 24.15,-3.25 24.14,-3.27 24.11,-3.28 24.09,-3.28 24.07,-3.28 24.04,-3.27 24.03,-3.25 24.01,-3.23 24.01,-3.20 24.01,-3.18 24.03,-3.16 24.04,-3.14 24.07,-3.13 24.09,-3.12 24.11,-3.13 24.14,-3.14 24.15,-3.16 24.17,-3.18 24.17,-3.20" fill="none" stroke="#8026b2" stroke-width="0.006" stroke-dasharray="0.025 0.015"/>
-<polygon points="23.95,-3.00 24.23,-3.00 24.23,-3.06 23.95,-3.06" fill="none" stroke="#d91414" stroke-width="0.006"/>
+<polyline points="24.17,-3.03 24.17,-3.05 24.15,-3.07 24.14,-3.09 24.11,-3.10 24.09,-3.11 24.07,-3.10 24.04,-3.09 24.03,-3.07 24.01,-3.05 24.01,-3.03" fill="none" stroke="#ed7300" stroke-width="0.006"/>
+<polyline points="23.99,-3.03 24.19,-3.03" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="24.17,-2.85 24.17,-2.88 24.15,-2.90 24.14,-2.92 24.11,-2.93 24.09,-2.93 24.07,-2.93 24.04,-2.92 24.03,-2.90 24.01,-2.88 24.01,-2.85" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="23.99,-2.85 24.19,-2.85" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="24.17,-2.68 24.17,-2.70 24.15,-2.72 24.14,-2.74 24.11,-2.75 24.09,-2.76 24.07,-2.75 24.04,-2.74 24.03,-2.72 24.01,-2.70 24.01,-2.68" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <polyline points="23.99,-2.68 24.19,-2.68" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="24.17,-2.50 24.17,-2.53 24.15,-2.55 24.14,-2.57 24.11,-2.58 24.09,-2.58 24.07,-2.58 24.04,-2.57 24.03,-2.55 24.01,-2.53 24.01,-2.50" fill="none" stroke="#ed7300" stroke-width="0.006"/>
-<polyline points="23.99,-2.50 24.19,-2.50" fill="none" stroke="#ed7300" stroke-width="0.006"/>
 <text x="11.39" y="-5.66" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W1</text>
 <text x="11.39" y="-6.26" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W2</text>
 <text x="11.39" y="-6.86" font-size="0.081" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.023" paint-order="stroke">W3</text>
@@ -535,13 +533,12 @@
 <text x="23.29" y="-3.38" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">كاشف تسرب البوتاجاز (قرب الأرض)</text>
 <text x="24.27" y="-3.33" font-size="0.094" fill="#8026b2" direction="rtl" dominant-baseline="central">H</text>
 <text x="23.29" y="-3.20" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">كاشف حرارة (المطبخ)</text>
-<text x="23.29" y="-3.03" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">تغذية شريط LED في الكرانيش</text>
-<text x="24.27" y="-2.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
-<text x="23.29" y="-2.85" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">نقطة جهاز: ثلاجة، فرن، غسالة أطباق، ميكروويف، موقد</text>
-<text x="24.27" y="-2.81" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
-<text x="23.29" y="-2.68" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح السخان ثنائي القطب</text>
-<text x="24.27" y="-2.63" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
-<text x="23.29" y="-2.50" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">بريزة بنك المطبخ</text>
-<text x="23.29" y="-2.33" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">المتقطع في المسقط: خزائن علوية أو جهاز بارز</text>
-<text x="23.29" y="-2.15" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">الخط القطري: وحدة طولية حتى 230</text>
+<text x="24.27" y="-3.16" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="23.29" y="-3.03" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">نقطة جهاز: ثلاجة، فرن، غسالة أطباق، ميكروويف، موقد</text>
+<text x="24.27" y="-2.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
+<text x="23.29" y="-2.85" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح السخان ثنائي القطب</text>
+<text x="24.27" y="-2.81" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
+<text x="23.29" y="-2.68" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">بريزة بنك المطبخ</text>
+<text x="23.29" y="-2.50" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">المتقطع في المسقط: خزائن علوية أو جهاز بارز</text>
+<text x="23.29" y="-2.33" font-size="0.069" fill="#000000" direction="rtl" dominant-baseline="central">الخط القطري: وحدة طولية حتى 230</text>
 </svg>
