@@ -2,17 +2,8 @@
 <rect x="0.96" y="-12.10" width="21.62" height="14.00" fill="#fff"/>
 <path d="M4.33,-0.00 L4.03,-0.00 L4.03,-0.27 L4.03,-8.73 L4.03,-9.03 L4.33,-9.03 L14.40,-9.03 L14.40,-8.73 L4.33,-8.73 L4.33,-0.27 L20.21,-0.27 L20.21,-2.84 L20.02,-2.84 L20.02,-3.11 L21.10,-3.11 L21.10,-5.58 L20.50,-5.58 L20.50,-5.83 L20.21,-5.83 L20.21,-8.73 L17.29,-8.73 L17.29,-9.03 L20.21,-9.03 L20.50,-9.03 L20.50,-8.73 L20.50,-5.85 L21.25,-5.85 L21.25,-5.58 L21.25,-3.11 L21.25,-2.84 L20.50,-2.84 L20.50,-0.27 L20.50,-0.00 L20.21,-0.00 L4.33,-0.00Z" fill="#737373" fill-rule="evenodd" stroke="#000000" stroke-width="0.035"/>
 <path d="M14.40,-5.01 L14.40,-10.00 L17.29,-10.00 L17.29,-5.01 L14.40,-5.01ZM17.04,-9.75 L14.65,-9.75 L14.65,-5.26 L17.04,-5.26 L17.04,-9.75Z" fill="#737373" fill-rule="evenodd" stroke="#000000" stroke-width="0.035"/>
-<polyline points="16.50,-6.40 16.48,-6.56 16.42,-6.71 16.32,-6.84 16.19,-6.94 16.04,-7.00 15.88,-7.03 15.71,-7.00 15.56,-6.94 15.43,-6.84 15.33,-6.71 15.27,-6.56 15.25,-6.40 15.27,-6.24 15.33,-6.09 15.43,-5.96 15.56,-5.86 15.71,-5.80 15.88,-5.78 16.04,-5.80 16.19,-5.86 16.32,-5.96 16.42,-6.09 16.48,-6.24 16.50,-6.40" fill="none" stroke="#000000" stroke-width="0.025"/>
-<polyline points="16.43,-8.10 16.41,-8.24 16.35,-8.38 16.26,-8.49 16.15,-8.58 16.02,-8.63 15.88,-8.65 15.73,-8.63 15.60,-8.58 15.49,-8.49 15.40,-8.38 15.34,-8.24 15.32,-8.10 15.34,-7.96 15.40,-7.82 15.49,-7.71 15.60,-7.62 15.73,-7.57 15.88,-7.55 16.02,-7.57 16.15,-7.62 16.26,-7.71 16.35,-7.82 16.41,-7.96 16.43,-8.10" fill="none" stroke="#000000" stroke-width="0.025"/>
-<polygon points="15.00,-5.53 16.75,-5.53 16.75,-8.90 15.00,-8.90" fill="none" stroke="#4c4c4c" stroke-width="0.015" stroke-dasharray="0.120 0.080"/>
-<polygon points="14.21,-7.25 14.24,-7.25 14.24,-7.70 14.21,-7.70" fill="none" stroke="#333333" stroke-width="0.015"/>
-<polyline points="14.21,-7.25 14.40,-7.25" fill="none" stroke="#333333" stroke-width="0.015"/>
-<polyline points="14.21,-7.40 14.40,-7.40" fill="none" stroke="#333333" stroke-width="0.015"/>
-<polyline points="14.21,-7.55 14.40,-7.55" fill="none" stroke="#333333" stroke-width="0.015"/>
-<polyline points="14.21,-7.70 14.40,-7.70" fill="none" stroke="#333333" stroke-width="0.015"/>
-<polyline points="13.80,-7.82 13.71,-7.81 13.63,-7.78 13.56,-7.72 13.50,-7.65 13.47,-7.57 13.46,-7.47 13.47,-7.38 13.50,-7.30 13.56,-7.23 13.63,-7.17 13.71,-7.14 13.80,-7.12" fill="none" stroke="#4c4c4c" stroke-width="0.015" stroke-dasharray="0.120 0.080"/>
-<polyline points="13.80,-7.12 14.24,-7.12" fill="none" stroke="#4c4c4c" stroke-width="0.015" stroke-dasharray="0.120 0.080"/>
-<polyline points="13.80,-7.82 14.24,-7.82" fill="none" stroke="#4c4c4c" stroke-width="0.015" stroke-dasharray="0.120 0.080"/>
+<polyline points="16.50,-6.40 16.48,-6.56 16.42,-6.71 16.32,-6.84 16.19,-6.94 16.04,-7.00 15.88,-7.03 15.71,-7.00 15.56,-6.94 15.43,-6.84 15.33,-6.71 15.27,-6.56 15.25,-6.40 15.27,-6.24 15.33,-6.09 15.43,-5.96 15.56,-5.86 15.71,-5.80 15.88,-5.78 16.04,-5.80 16.19,-5.86 16.32,-5.96 16.42,-6.09 16.48,-6.24 16.50,-6.40" fill="none" stroke="#4c4c4c" stroke-width="0.015" stroke-dasharray="0.120 0.080"/>
+<polyline points="16.43,-8.10 16.41,-8.24 16.35,-8.38 16.26,-8.49 16.15,-8.58 16.02,-8.63 15.88,-8.65 15.73,-8.63 15.60,-8.58 15.49,-8.49 15.40,-8.38 15.34,-8.24 15.32,-8.10 15.34,-7.96 15.40,-7.82 15.49,-7.71 15.60,-7.62 15.73,-7.57 15.88,-7.55 16.02,-7.57 16.15,-7.62 16.26,-7.71 16.35,-7.82 16.41,-7.96 16.43,-8.10" fill="none" stroke="#4c4c4c" stroke-width="0.015" stroke-dasharray="0.120 0.080"/>
 <polyline points="15.00,-5.01 15.00,-4.16" fill="none" stroke="#000000" stroke-width="0.018"/>
 <polyline points="15.00,-4.16 15.08,-4.16 15.17,-4.17 15.25,-4.19 15.33,-4.22 15.40,-4.26 15.47,-4.30 15.54,-4.35 15.60,-4.40 15.66,-4.47 15.71,-4.53 15.75,-4.60 15.79,-4.68 15.81,-4.76 15.83,-4.84 15.85,-4.92 15.85,-5.01" fill="none" stroke="#000000" stroke-width="0.018"/>
 <polygon points="10.05,-0.28 10.99,-0.28 10.99,-3.74 10.05,-3.74" fill="none" stroke="#000000" stroke-width="0.025"/>
@@ -38,10 +29,6 @@
 <polyline points="7.31,-7.83 8.09,-8.13" fill="none" stroke="#000000" stroke-width="0.025"/>
 <polygon points="9.41,-7.83 10.19,-7.83 10.19,-8.13 9.41,-8.13" fill="none" stroke="#000000" stroke-width="0.025"/>
 <polyline points="9.41,-7.83 10.19,-8.13" fill="none" stroke="#000000" stroke-width="0.025"/>
-<polygon points="17.33,-5.15 17.93,-5.15 17.93,-6.65 17.33,-6.65" fill="none" stroke="#595959" stroke-width="0.013"/>
-<polyline points="17.33,-5.15 17.93,-6.65" fill="none" stroke="#595959" stroke-width="0.013"/>
-<polygon points="17.33,-6.70 17.93,-6.70 17.93,-8.20 17.33,-8.20" fill="none" stroke="#595959" stroke-width="0.013"/>
-<polyline points="17.33,-6.70 17.93,-8.20" fill="none" stroke="#595959" stroke-width="0.013"/>
 <polyline points="12.39,-4.71 11.69,-4.71" fill="none" stroke="#000000" stroke-width="0.025"/>
 <polyline points="11.69,-4.71 11.84,-4.61" fill="none" stroke="#000000" stroke-width="0.025"/>
 <polyline points="11.69,-4.71 11.84,-4.80" fill="none" stroke="#000000" stroke-width="0.025"/>
@@ -199,8 +186,7 @@
 <polyline points="3.83,-0.00 2.38,-0.00" fill="none" stroke="#000000" stroke-width="0.013"/>
 <polyline points="2.50,0.06 2.62,-0.06" fill="none" stroke="#000000" stroke-width="0.013"/>
 <text x="15.84" y="-9.55" font-size="0.250" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.070" paint-order="stroke">سطح غرفة السلم ‎+13.40</text>
-<text x="14.83" y="-7.21" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke" transform="rotate(-90 14.83,-7.21)">خزانا مياه 1,500 + 1,000 لتر بساتر شيش</text>
-<text x="12.96" y="-7.45" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">سلم بقفص حماية</text>
+<text x="14.83" y="-7.21" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke" transform="rotate(-90 14.83,-7.21)">مكان خزانين اختياريين 1,500 + 1,000 لتر</text>
 <text x="15.43" y="-3.91" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">باب السطح</text>
 <text x="12.37" y="-3.07" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">منور بشبكة أمان</text>
 <text x="12.62" y="-2.80" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">وغطاء بولي كربونات مرفوع 50 سم بجوانب شيش</text>
@@ -216,10 +202,6 @@
 <text x="9.80" y="-7.63" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">F2-6</text>
 <text x="8.60" y="-7.50" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">وحدات تكييف على حوامل مجلفنة 20 سم لا تحجز الميول</text>
 <text x="14.40" y="-0.57" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">وحدات تكييف الوحدة (ب) وجناح النوم</text>
-<text x="18.68" y="-6.02" font-size="0.200" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.056" paint-order="stroke">خزانة الوحدة (أ)</text>
-<text x="18.68" y="-5.75" font-size="0.175" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.049" paint-order="stroke">صاج مجلفن 150 × 60 × 190 تُفك</text>
-<text x="18.68" y="-7.57" font-size="0.200" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.056" paint-order="stroke">خزانة الوحدة (ب)</text>
-<text x="18.68" y="-7.30" font-size="0.175" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.049" paint-order="stroke">صاج مجلفن 150 × 60 × 190 تُفك</text>
 <text x="9.30" y="-8.42" font-size="0.200" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.056" paint-order="stroke">البلاطة أوطى 5 سم</text>
 <text x="7.05" y="-5.40" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">منشر الوحدة (أ)</text>
 <text x="18.60" y="-2.45" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">منشر الوحدة (ب)</text>
