@@ -31,12 +31,12 @@
 <path d="M14.70,-8.68 L14.06,-8.68 L14.06,-9.02 L14.70,-9.02 L14.70,-8.68Z" fill="#adadad" fill-rule="evenodd" stroke="#808080" stroke-width="0.007"/>
 <path d="M17.01,-8.68 L17.01,-9.02 L17.65,-9.02 L17.65,-8.68 L17.01,-8.68Z" fill="#adadad" fill-rule="evenodd" stroke="#808080" stroke-width="0.007"/>
 <path d="M19.38,-8.68 L19.38,-9.02 L20.02,-9.02 L20.02,-8.68 L19.38,-8.68Z" fill="#adadad" fill-rule="evenodd" stroke="#808080" stroke-width="0.007"/>
-<path d="M4.88,-0.27 L5.94,-0.27 L5.94,-0.52 L4.88,-0.52Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
+<path d="M5.09,-0.27 L6.15,-0.27 L6.15,-0.52 L5.09,-0.52Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
 <path d="M3.61,-4.42 L3.98,-4.42 L3.98,-5.37 L3.61,-5.37Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
 <path d="M13.08,-0.87 L13.33,-0.87 L13.33,-1.92 L13.08,-1.92Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
 <path d="M3.61,-4.42 L3.98,-4.42 L3.98,-5.37 L3.61,-5.37Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
 <path d="M19.51,-2.30 L19.73,-2.30 L19.73,-3.10 L19.51,-3.10Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
-<path d="M20.41,-0.20 L21.19,-0.20 L21.19,-0.50 L20.41,-0.50Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
+<path d="M20.51,-0.20 L21.29,-0.20 L21.29,-0.50 L20.51,-0.50Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
 <path d="M19.98,2.77 L20.42,2.77 L20.42,2.63 L19.98,2.63Z" fill="#ccede6" fill-rule="evenodd" stroke="#008073" stroke-width="0.015"/>
 <polyline points="4.03,-0.32 4.03,-1.70" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="4.33,-0.32 4.33,-1.70" fill="none" stroke="#adadad" stroke-width="0.005"/>
@@ -138,10 +138,6 @@
 <polygon points="11.37,-1.20 12.07,-1.20 12.07,-1.90 11.37,-1.90" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="5.00,-6.45 6.80,-6.45 6.80,-7.35 5.00,-7.35" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="7.95,-8.13 10.93,-8.13 10.93,-8.73 7.95,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="8.15,-6.15 10.35,-6.15 10.35,-7.05 8.15,-7.05" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="8.39,-5.69 8.81,-5.69 8.81,-6.11 8.39,-6.11" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="9.04,-5.69 9.46,-5.69 9.46,-6.11 9.04,-6.11" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polygon points="9.69,-5.69 10.11,-5.69 10.11,-6.11 9.69,-6.11" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="11.70,-8.23 13.20,-8.23 13.20,-8.73 11.70,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="13.36,-8.13 13.96,-8.13 13.96,-8.73 13.36,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="13.36,-8.13 13.96,-8.13 13.96,-8.73 13.36,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
@@ -244,11 +240,11 @@
 <polyline points="3.83,-0.00 2.38,-0.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="2.50,0.06 2.62,-0.06" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="3.61,-4.42 3.98,-5.37" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
-<polyline points="5.41,-0.40 3.80,-0.40 3.80,-4.89" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
+<polyline points="5.62,-0.40 3.80,-0.40 3.80,-4.89" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
 <polyline points="3.61,-4.42 3.98,-5.37" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
 <polyline points="13.21,-1.40 3.80,-1.40 3.80,-4.89" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
-<polyline points="20.41,-0.20 21.19,-0.50" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
-<polyline points="19.62,-2.70 20.80,-2.70 20.80,-0.35" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
+<polyline points="20.51,-0.20 21.29,-0.50" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
+<polyline points="19.62,-2.70 20.90,-2.70 20.90,-0.35" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
 <polygon points="14.55,-1.59 14.71,-1.59 14.71,-1.75 14.55,-1.75" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polygon points="20.00,3.20 20.40,3.20 20.40,3.00 20.00,3.00" fill="none" stroke="#008073" stroke-width="0.015"/>
 <polyline points="20.00,3.20 20.40,3.00" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
@@ -309,12 +305,12 @@
 <text x="2.86" y="-4.47" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">111</text>
 <text x="2.86" y="-7.02" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">397</text>
 <text x="2.36" y="-4.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">902</text>
-<text x="5.41" y="-0.70" font-size="0.125" fill="#008073" direction="rtl" dominant-baseline="central">AC-B1 — 3 حصان (24K BTU) — نحاس 8.4 م</text>
+<text x="5.62" y="-0.70" font-size="0.125" fill="#008073" direction="rtl" dominant-baseline="central">AC-B1 — 3 حصان (24K BTU) — نحاس 8.7 م</text>
 <text x="3.80" y="-5.62" font-size="0.106" fill="#008073" direction="rtl" dominant-baseline="central">B1 ‎+1.30</text>
 <text x="13.21" y="-1.70" font-size="0.125" fill="#008073" direction="rtl" dominant-baseline="central">AC-B3 — 3 حصان (24K BTU) — نحاس 16.3 م</text>
 <text x="3.80" y="-5.62" font-size="0.106" fill="#008073" direction="rtl" dominant-baseline="central">B3 ‎+2.35</text>
-<text x="19.62" y="-3.00" font-size="0.125" fill="#008073" direction="rtl" dominant-baseline="central">AC-B6 — 1.5 حصان (12K BTU) — نحاس 5.3 م</text>
-<text x="20.80" y="-0.75" font-size="0.106" fill="#008073" direction="rtl" dominant-baseline="central">B6 ‎+0.13</text>
+<text x="19.62" y="-3.00" font-size="0.125" fill="#008073" direction="rtl" dominant-baseline="central">AC-B6 — 1.5 حصان (12K BTU) — نحاس 5.7 م</text>
+<text x="20.90" y="-0.75" font-size="0.106" fill="#008073" direction="rtl" dominant-baseline="central">B6 ‎+0.93</text>
 <text x="14.81" y="-1.80" font-size="0.094" fill="#d91414" direction="rtl" dominant-baseline="central">EF</text>
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الرموز</text>
 <text x="17.75" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة داخلية جدارية (مقاسها الفعلي)</text>
