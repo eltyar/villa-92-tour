@@ -422,7 +422,7 @@
 <text x="16.37" y="-8.51" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.042" paint-order="stroke">عدادات الكهرباء (تجويف قائم)</text>
 <text x="18.27" y="-6.58" font-size="0.225" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.063" paint-order="stroke">صاعد</text>
 <text x="18.27" y="-6.22" font-size="0.163" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.045" paint-order="stroke">5 × 17 سم، نائمة 30</text>
-<text x="16.75" y="-6.85" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.052" paint-order="stroke">بسطة المدخل ‎+1.20</text>
+<text x="16.75" y="-6.85" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.052" paint-order="stroke">بسطة الدور الأرضي ‎+1.20</text>
 <text x="19.44" y="-8.15" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.052" paint-order="stroke">‎+0.35</text>
 <text x="17.10" y="-8.15" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.052" paint-order="stroke">هابط للبدروم</text>
 <text x="17.10" y="-7.93" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.042" paint-order="stroke">14 × 19.6 سم، نائمة 28</text>
@@ -537,8 +537,8 @@
 <text x="19.27" y="-7.02" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" transform="rotate(-90 19.27,-7.02)">343</text>
 <text x="19.44" y="-8.88" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" transform="rotate(-90 19.44,-8.88)">29.5</text>
 <text x="7.87" y="-0.95" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب4</text>
-<text x="7.87" y="-4.57" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب6</text>
-<text x="7.87" y="-5.80" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب6</text>
+<text x="7.87" y="-4.57" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب7</text>
+<text x="7.87" y="-5.80" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب7</text>
 <text x="8.85" y="-3.86" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب4</text>
 <text x="11.66" y="-3.86" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ف3</text>
 <text x="14.18" y="-3.86" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ف8</text>
@@ -546,14 +546,14 @@
 <text x="12.96" y="-5.09" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ف9</text>
 <text x="15.49" y="-2.20" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ف7</text>
 <text x="15.49" y="-4.47" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ف2</text>
-<text x="16.25" y="-5.16" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب7</text>
-<text x="19.59" y="-7.18" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب10</text>
+<text x="16.25" y="-5.16" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب8</text>
+<text x="19.59" y="-7.18" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب11</text>
 <text x="19.46" y="-1.55" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
 <text x="19.46" y="-3.85" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
-<text x="4.60" y="-2.60" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش15</text>
+<text x="4.60" y="-2.60" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش16</text>
 <text x="4.60" y="-6.90" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
 <text x="10.00" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
-<text x="13.00" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش14</text>
+<text x="13.00" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش15</text>
 <text x="18.52" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش7</text>
 <text x="9.67" y="-1.02" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش3</text>
 <text x="9.67" y="-2.85" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش3</text>
