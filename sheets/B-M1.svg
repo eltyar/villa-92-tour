@@ -251,7 +251,7 @@
 <polyline points="19.90,3.50 20.50,3.50" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
 <polygon points="20.12,3.98 20.28,3.98 20.28,3.82 20.12,3.82" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <text x="16.20" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">صاعد للمدخل</text>
-<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28</text>
+<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="20.77" y="-8.15" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">116</text>
 <text x="20.77" y="-7.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">12</text>
 <text x="20.77" y="-6.38" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">215</text>
@@ -315,7 +315,7 @@
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الرموز</text>
 <text x="17.75" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة داخلية جدارية (مقاسها الفعلي)</text>
 <text x="17.75" y="3.10" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة خارجية على حامل</text>
-<text x="17.75" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نحاس + كابل + صرف (تخطيطي)</text>
+<text x="17.75" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نحاس + كابل (تخطيطي)؛ والصرف في M-40</text>
 <text x="20.38" y="3.77" font-size="0.094" fill="#d91414" direction="rtl" dominant-baseline="central">EF</text>
 <text x="17.75" y="3.90" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">شفاط حمام إلى صاعد الشفت</text>
 </svg>

@@ -264,7 +264,7 @@
 <polyline points="3.83,-0.00 2.38,-0.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="2.50,0.06 2.62,-0.06" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polygon points="20.02,-3.11 21.25,-3.11 21.25,-5.58 20.02,-5.58" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="14.54,-7.34 14.54,-8.85 13.68,-8.85 13.68,-9.00" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
+<polyline points="14.54,-7.19 14.54,-8.85 13.68,-8.85 13.68,-9.00" fill="none" stroke="#008073" stroke-width="0.013" stroke-dasharray="0.200 0.060"/>
 <polygon points="8.90,-1.22 9.06,-1.22 9.06,-1.38 8.90,-1.38" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polygon points="8.90,-3.05 9.06,-3.05 9.06,-3.21 8.90,-3.21" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polygon points="20.00,3.20 20.40,3.20 20.40,3.00 20.00,3.00" fill="none" stroke="#008073" stroke-width="0.015"/>
@@ -336,7 +336,7 @@
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الرموز</text>
 <text x="17.75" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة داخلية جدارية (مقاسها الفعلي)</text>
 <text x="17.75" y="3.10" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة خارجية على حامل</text>
-<text x="17.75" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نحاس + كابل + صرف (تخطيطي)</text>
+<text x="17.75" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نحاس + كابل (تخطيطي)؛ والصرف في M-40</text>
 <text x="20.38" y="3.77" font-size="0.094" fill="#d91414" direction="rtl" dominant-baseline="central">EF</text>
 <text x="17.75" y="3.90" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">شفاط حمام إلى صاعد الشفت</text>
 </svg>

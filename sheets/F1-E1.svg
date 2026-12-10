@@ -363,27 +363,21 @@
 <polyline points="9.96,-3.50 9.96,-3.51 9.95,-3.52 9.94,-3.53 9.93,-3.53 9.92,-3.54 9.91,-3.53 9.90,-3.53 9.89,-3.52 9.89,-3.51 9.89,-3.50 9.89,-3.49 9.89,-3.48 9.90,-3.47 9.91,-3.47 9.92,-3.46 9.93,-3.47 9.94,-3.47 9.95,-3.48 9.96,-3.49 9.96,-3.50" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="9.95,-3.53 10.02,-3.60" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="10.02,-3.60 10.06,-3.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="8.76,-4.51 8.75,-4.53 8.74,-4.56 8.72,-4.57 8.70,-4.59 8.68,-4.59 8.65,-4.59 8.63,-4.57 8.61,-4.56 8.60,-4.53 8.60,-4.51 8.60,-4.49 8.61,-4.46 8.63,-4.45 8.65,-4.43 8.68,-4.43 8.70,-4.43 8.72,-4.45 8.74,-4.46 8.75,-4.49 8.76,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="8.62,-4.45 8.73,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="8.62,-4.57 8.73,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="10.21,-4.51 10.21,-4.53 10.19,-4.56 10.18,-4.57 10.15,-4.59 10.13,-4.59 10.10,-4.59 10.08,-4.57 10.06,-4.56 10.05,-4.53 10.05,-4.51 10.05,-4.49 10.06,-4.46 10.08,-4.45 10.10,-4.43 10.13,-4.43 10.15,-4.43 10.18,-4.45 10.19,-4.46 10.21,-4.49 10.21,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="10.07,-4.45 10.18,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="10.07,-4.57 10.18,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="11.66,-4.51 11.66,-4.53 11.65,-4.56 11.63,-4.57 11.61,-4.59 11.58,-4.59 11.56,-4.59 11.53,-4.57 11.52,-4.56 11.51,-4.53 11.50,-4.51 11.51,-4.49 11.52,-4.46 11.53,-4.45 11.56,-4.43 11.58,-4.43 11.61,-4.43 11.63,-4.45 11.65,-4.46 11.66,-4.49 11.66,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="11.53,-4.45 11.64,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="11.53,-4.57 11.64,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="9.05,-4.51 9.04,-4.53 9.03,-4.56 9.01,-4.57 8.99,-4.59 8.97,-4.59 8.94,-4.59 8.92,-4.57 8.90,-4.56 8.89,-4.53 8.89,-4.51 8.89,-4.49 8.90,-4.46 8.92,-4.45 8.94,-4.43 8.97,-4.43 8.99,-4.43 9.01,-4.45 9.03,-4.46 9.04,-4.49 9.05,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="8.91,-4.45 9.02,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="8.91,-4.57 9.02,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="11.08,-4.51 11.08,-4.53 11.07,-4.56 11.05,-4.57 11.03,-4.59 11.00,-4.59 10.98,-4.59 10.95,-4.57 10.94,-4.56 10.92,-4.53 10.92,-4.51 10.92,-4.49 10.94,-4.46 10.95,-4.45 10.98,-4.43 11.00,-4.43 11.03,-4.43 11.05,-4.45 11.07,-4.46 11.08,-4.49 11.08,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="10.95,-4.45 11.06,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="10.95,-4.57 11.06,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="13.12,-4.51 13.11,-4.53 13.10,-4.56 13.08,-4.57 13.06,-4.59 13.04,-4.59 13.01,-4.59 12.99,-4.57 12.97,-4.56 12.96,-4.53 12.96,-4.51 12.96,-4.49 12.97,-4.46 12.99,-4.45 13.01,-4.43 13.04,-4.43 13.06,-4.43 13.08,-4.45 13.10,-4.46 13.11,-4.49 13.12,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="12.98,-4.45 13.09,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="12.98,-4.57 13.09,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="14.57,-4.51 14.56,-4.53 14.55,-4.56 14.54,-4.57 14.51,-4.59 14.49,-4.59 14.46,-4.59 14.44,-4.57 14.42,-4.56 14.41,-4.53 14.41,-4.51 14.41,-4.49 14.42,-4.46 14.44,-4.45 14.46,-4.43 14.49,-4.43 14.51,-4.43 14.54,-4.45 14.55,-4.46 14.56,-4.49 14.57,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="14.43,-4.45 14.54,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="14.43,-4.57 14.54,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="16.02,-4.51 16.02,-4.53 16.01,-4.56 15.99,-4.57 15.97,-4.59 15.94,-4.59 15.92,-4.59 15.89,-4.57 15.88,-4.56 15.86,-4.53 15.86,-4.51 15.86,-4.49 15.88,-4.46 15.89,-4.45 15.92,-4.43 15.94,-4.43 15.97,-4.43 15.99,-4.45 16.01,-4.46 16.02,-4.49 16.02,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="15.89,-4.45 16.00,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="15.89,-4.57 16.00,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="17.47,-4.51 17.47,-4.53 17.46,-4.56 17.44,-4.57 17.42,-4.59 17.39,-4.59 17.37,-4.59 17.35,-4.57 17.33,-4.56 17.32,-4.53 17.31,-4.51 17.32,-4.49 17.33,-4.46 17.35,-4.45 17.37,-4.43 17.39,-4.43 17.42,-4.43 17.44,-4.45 17.46,-4.46 17.47,-4.49 17.47,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="17.34,-4.45 17.45,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
-<polyline points="17.34,-4.57 17.45,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="15.15,-4.51 15.15,-4.53 15.13,-4.56 15.12,-4.57 15.09,-4.59 15.07,-4.59 15.04,-4.59 15.02,-4.57 15.00,-4.56 14.99,-4.53 14.99,-4.51 14.99,-4.49 15.00,-4.46 15.02,-4.45 15.04,-4.43 15.07,-4.43 15.09,-4.43 15.12,-4.45 15.13,-4.46 15.15,-4.49 15.15,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="15.01,-4.45 15.12,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="15.01,-4.57 15.12,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="17.18,-4.51 17.18,-4.53 17.17,-4.56 17.15,-4.57 17.13,-4.59 17.10,-4.59 17.08,-4.59 17.06,-4.57 17.04,-4.56 17.03,-4.53 17.02,-4.51 17.03,-4.49 17.04,-4.46 17.06,-4.45 17.08,-4.43 17.10,-4.43 17.13,-4.43 17.15,-4.45 17.17,-4.46 17.18,-4.49 17.18,-4.51" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="17.05,-4.45 17.16,-4.57" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polyline points="17.05,-4.57 17.16,-4.45" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="8.26,-4.03 8.25,-4.04 8.25,-4.05 8.24,-4.06 8.23,-4.06 8.22,-4.06 8.21,-4.06 8.20,-4.06 8.19,-4.05 8.19,-4.04 8.18,-4.03 8.19,-4.02 8.19,-4.01 8.20,-4.00 8.21,-3.99 8.22,-3.99 8.23,-3.99 8.24,-4.00 8.25,-4.01 8.25,-4.02 8.26,-4.03" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="8.25,-4.05 8.32,-4.13" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="8.32,-4.13 8.36,-4.10" fill="none" stroke="#d91414" stroke-width="0.011"/>
@@ -486,11 +480,10 @@
 <text x="8.63" y="-0.80" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-02</text>
 <text x="8.63" y="-2.63" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-02</text>
 <text x="9.74" y="-3.29" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-03</text>
-<text x="8.78" y="-4.31" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-03</text>
+<text x="9.07" y="-4.31" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-03</text>
 <text x="11.76" y="-3.50" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-03</text>
 <text x="11.44" y="-8.28" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-03</text>
-<text x="12.91" y="-6.75" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-04</text>
-<text x="20.74" y="-5.33" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-04</text>
+<text x="20.74" y="-5.33" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-F1-03</text>
 <text x="13.70" y="-3.90" font-size="0.112" fill="#d91414" direction="rtl" dominant-baseline="central">ت1</text>
 <text x="17.37" y="-4.45" font-size="0.112" fill="#ed7300" direction="rtl" dominant-baseline="central">DB-A-F1 — منتصفها 1.55</text>
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الرموز</text>

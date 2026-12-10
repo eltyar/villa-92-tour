@@ -254,8 +254,8 @@
 <polyline points="6.99,-8.73 6.99,-8.71 7.01,-8.68 7.02,-8.67 7.05,-8.65 7.07,-8.65 7.09,-8.65 7.12,-8.67 7.13,-8.68 7.15,-8.71 7.15,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="7.17,-8.73 6.97,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="5.98,-6.90 5.98,-6.92 5.96,-6.95 5.95,-6.96 5.92,-6.98 5.90,-6.98 5.88,-6.98 5.85,-6.96 5.84,-6.95 5.82,-6.92 5.82,-6.90 5.82,-6.88 5.84,-6.85 5.85,-6.84 5.88,-6.82 5.90,-6.82 5.92,-6.82 5.95,-6.84 5.96,-6.85 5.98,-6.88 5.98,-6.90" fill="none" stroke="#ed7300" stroke-width="0.011"/>
-<polyline points="8.62,-8.73 8.62,-8.71 8.64,-8.68 8.65,-8.67 8.68,-8.65 8.70,-8.65 8.72,-8.65 8.75,-8.67 8.76,-8.68 8.78,-8.71 8.78,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
-<polyline points="8.80,-8.73 8.60,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
+<polyline points="8.34,-8.73 8.34,-8.71 8.36,-8.68 8.37,-8.67 8.40,-8.65 8.42,-8.65 8.44,-8.65 8.47,-8.67 8.48,-8.68 8.50,-8.71 8.50,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
+<polyline points="8.52,-8.73 8.32,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="10.10,-8.73 10.10,-8.71 10.12,-8.68 10.13,-8.67 10.16,-8.65 10.18,-8.65 10.20,-8.65 10.23,-8.67 10.24,-8.68 10.26,-8.71 10.26,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="10.28,-8.73 10.08,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="9.76,-8.73 9.76,-8.71 9.78,-8.68 9.79,-8.67 9.82,-8.65 9.84,-8.65 9.86,-8.65 9.89,-8.67 9.90,-8.68 9.92,-8.71 9.92,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
@@ -306,8 +306,8 @@
 <polyline points="19.73,-3.15 19.73,-3.35" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="13.53,-2.63 13.53,-2.65 13.51,-2.68 13.50,-2.69 13.47,-2.71 13.45,-2.71 13.43,-2.71 13.40,-2.69 13.39,-2.68 13.37,-2.65 13.37,-2.63" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="13.35,-2.63 13.55,-2.63" fill="none" stroke="#ed7300" stroke-width="0.011"/>
-<polyline points="8.82,-8.73 8.82,-8.71 8.84,-8.68 8.85,-8.67 8.88,-8.65 8.90,-8.65 8.92,-8.65 8.95,-8.67 8.96,-8.68 8.98,-8.71 8.98,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
-<polyline points="9.00,-8.73 8.80,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
+<polyline points="8.87,-8.73 8.87,-8.71 8.89,-8.68 8.90,-8.67 8.93,-8.65 8.95,-8.65 8.97,-8.65 9.00,-8.67 9.01,-8.68 9.03,-8.71 9.03,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
+<polyline points="9.05,-8.73 8.85,-8.73" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="20.28,2.70 20.28,2.68 20.26,2.65 20.25,2.64 20.22,2.62 20.20,2.62 20.18,2.62 20.15,2.64 20.14,2.65 20.12,2.68 20.12,2.70" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="20.10,2.70 20.30,2.70" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="20.28,3.10 20.28,3.08 20.26,3.05 20.25,3.04 20.22,3.02 20.20,3.02 20.18,3.02 20.15,3.04 20.14,3.05 20.12,3.08 20.12,3.10" fill="none" stroke="#ed7300" stroke-width="0.011"/>
@@ -334,7 +334,7 @@
 <polyline points="9.68,2.70 9.68,2.68 9.66,2.65 9.65,2.64 9.62,2.62 9.60,2.62 9.58,2.62 9.55,2.64 9.54,2.65 9.52,2.68 9.52,2.70" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <polyline points="9.50,2.70 9.70,2.70" fill="none" stroke="#ed7300" stroke-width="0.011"/>
 <text x="16.20" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">صاعد للمدخل</text>
-<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28</text>
+<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="20.77" y="-8.15" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">116</text>
 <text x="20.77" y="-7.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">12</text>
 <text x="20.77" y="-6.38" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">215</text>
@@ -389,7 +389,7 @@
 <text x="2.86" y="-7.02" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">397</text>
 <text x="2.36" y="-4.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">902</text>
 <text x="6.08" y="-7.03" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">F</text>
-<text x="8.88" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
+<text x="8.60" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="10.36" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="10.02" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
 <text x="12.25" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">m</text>
@@ -407,29 +407,28 @@
 <text x="13.51" y="-2.20" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">AC</text>
 <text x="19.91" y="-3.38" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">AC</text>
 <text x="13.63" y="-2.76" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
-<text x="9.08" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
-<text x="8.88" y="-8.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">‎+0.45</text>
+<text x="9.13" y="-8.86" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
+<text x="8.60" y="-8.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">‎+0.60</text>
 <text x="10.36" y="-8.98" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">‎+0.50</text>
 <text x="5.63" y="-0.07" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-04</text>
 <text x="7.17" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-04</text>
-<text x="8.80" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-07</text>
-<text x="10.28" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-09</text>
-<text x="9.94" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-08</text>
+<text x="8.52" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-07</text>
+<text x="10.28" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-08</text>
 <text x="12.17" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-05</text>
 <text x="11.37" y="-0.07" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-05</text>
 <text x="13.61" y="-1.75" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-05</text>
 <text x="15.39" y="-2.43" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-06</text>
-<text x="16.28" y="-6.50" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-10</text>
+<text x="16.28" y="-6.50" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-09</text>
 <text x="19.83" y="-6.03" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-06</text>
 <text x="16.53" y="-0.07" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-06</text>
 <text x="19.83" y="-7.97" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-06</text>
-<text x="13.76" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-11</text>
-<text x="13.91" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-12</text>
-<text x="6.39" y="-0.07" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-13</text>
-<text x="13.43" y="-1.88" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-14</text>
-<text x="19.83" y="-3.05" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-15</text>
-<text x="13.55" y="-2.43" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-16</text>
-<text x="9.00" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-17</text>
+<text x="13.76" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-10</text>
+<text x="13.91" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-11</text>
+<text x="6.39" y="-0.07" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-12</text>
+<text x="13.43" y="-1.88" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-13</text>
+<text x="19.83" y="-3.05" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-14</text>
+<text x="13.55" y="-2.43" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-15</text>
+<text x="9.05" y="-8.53" font-size="0.106" fill="#ed7300" direction="rtl" dominant-baseline="central">A-B-16</text>
 <text x="9.98" y="-8.93" font-size="0.112" fill="#ed7300" direction="rtl" dominant-baseline="central">ت1</text>
 <text x="16.48" y="-4.80" font-size="0.112" fill="#ed7300" direction="rtl" dominant-baseline="central">DB-A-B — منتصفها 1.55</text>
 <text x="18.97" y="-6.35" font-size="0.112" fill="#ed7300" direction="rtl" dominant-baseline="central">DB-A-ESS — منتصفها 1.55</text>
@@ -444,11 +443,11 @@
 <text x="20.38" y="4.17" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">m</text>
 <text x="17.75" y="4.30" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">بريزة مرآة خارج المنطقتين 1 و2 — 1.20</text>
 <text x="20.38" y="4.57" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">K</text>
-<text x="17.75" y="4.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">بريزة بنك المطبخ — 0.90 إلى 1.15</text>
+<text x="17.75" y="4.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">بريزة بنك المطبخ — 1.15</text>
 <text x="15.08" y="2.57" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">AC</text>
 <text x="12.45" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح فصل التكييف — 1.86 إلى 2.25</text>
 <text x="15.08" y="2.97" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">H</text>
-<text x="12.45" y="3.10" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح السخان ثنائي القطب — 0.45 إلى 1.20</text>
+<text x="12.45" y="3.10" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح السخان ثنائي القطب — 0.60 إلى 1.20</text>
 <text x="15.08" y="3.37" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">A</text>
 <text x="12.45" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نقطة جهاز: ثلاجة، فرن، غسالة أطباق، ميكروويف، موقد — 0.40 إلى 2.10</text>
 <text x="15.08" y="3.77" font-size="0.094" fill="#ed7300" direction="rtl" dominant-baseline="central">IP</text>

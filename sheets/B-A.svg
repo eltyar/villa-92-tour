@@ -372,7 +372,7 @@
 <polyline points="2.26,-9.00 2.25,-9.05 2.23,-9.10 2.20,-9.14 2.16,-9.17 2.11,-9.19 2.06,-9.20 2.01,-9.19 1.96,-9.17 1.92,-9.14 1.89,-9.10 1.87,-9.05 1.86,-9.00 1.87,-8.95 1.89,-8.90 1.92,-8.86 1.96,-8.83 2.01,-8.81 2.06,-8.80 2.11,-8.81 2.16,-8.83 2.20,-8.86 2.23,-8.90 2.25,-8.95 2.26,-9.00" fill="none" stroke="#737373" stroke-width="0.007" stroke-dasharray="0.250 0.050 0.030 0.050"/>
 <polyline points="22.20,-9.00 22.19,-9.05 22.17,-9.10 22.14,-9.14 22.10,-9.17 22.05,-9.19 22.00,-9.20 21.95,-9.19 21.90,-9.17 21.86,-9.14 21.83,-9.10 21.81,-9.05 21.80,-9.00 21.81,-8.95 21.83,-8.90 21.86,-8.86 21.90,-8.83 21.95,-8.81 22.00,-8.80 22.05,-8.81 22.10,-8.83 22.14,-8.86 22.17,-8.90 22.19,-8.95 22.20,-9.00" fill="none" stroke="#737373" stroke-width="0.007" stroke-dasharray="0.250 0.050 0.030 0.050"/>
 <text x="16.20" y="-8.15" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.052" paint-order="stroke">صاعد للمدخل</text>
-<text x="16.20" y="-7.93" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.042" paint-order="stroke">14 × 19.6 سم، نائمة 28</text>
+<text x="16.20" y="-7.93" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.042" paint-order="stroke">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="4.47" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">86.5</text>
 <text x="5.90" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">200</text>
 <text x="7.48" y="-9.56" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central">115</text>
@@ -479,10 +479,10 @@
 <text x="19.44" y="-7.51" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" transform="rotate(-90 19.44,-7.51)">12</text>
 <text x="19.27" y="-8.15" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" transform="rotate(-90 19.27,-8.15)">116</text>
 <text x="19.44" y="-8.88" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" transform="rotate(-90 19.44,-8.88)">29.5</text>
-<text x="14.12" y="-2.55" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب5</text>
-<text x="15.85" y="-3.15" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب7</text>
-<text x="15.45" y="-6.52" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب7</text>
-<text x="16.10" y="-5.90" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب4</text>
+<text x="14.12" y="-2.55" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب6</text>
+<text x="15.85" y="-3.15" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب8</text>
+<text x="15.45" y="-6.52" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب8</text>
+<text x="16.10" y="-5.90" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب5</text>
 <text x="19.30" y="-7.51" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ب1</text>
 <text x="4.60" y="-1.01" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ز3</text>
 <text x="4.60" y="-2.65" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ز8</text>
@@ -490,11 +490,11 @@
 <text x="4.60" y="-6.15" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ز5</text>
 <text x="4.60" y="-7.81" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ز6</text>
 <text x="5.90" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ز9</text>
-<text x="8.65" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش8</text>
-<text x="19.46" y="-4.02" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش11</text>
-<text x="10.18" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش6</text>
-<text x="13.06" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش6</text>
-<text x="15.81" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش5</text>
+<text x="8.65" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش9</text>
+<text x="19.46" y="-4.02" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش12</text>
+<text x="10.18" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش7</text>
+<text x="13.06" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش7</text>
+<text x="15.81" y="-8.46" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">ش6</text>
 <text x="7.18" y="-2.83" font-size="0.163" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.045" paint-order="stroke">B1  صالة متعددة الأغراض</text>
 <text x="7.18" y="-2.65" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.035" paint-order="stroke">صافي 570 × 476</text>
 <text x="7.23" y="-2.47" font-size="0.125" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.035" paint-order="stroke">م.ت.ن ‎-2.40</text>

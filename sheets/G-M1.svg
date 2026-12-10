@@ -123,10 +123,11 @@
 <polygon points="15.79,-8.73 16.95,-8.73 16.95,-8.93 15.79,-8.93" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.14,-5.66 20.14,-9.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.44,-5.66 20.44,-9.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="19.95,-6.37 18.85,-6.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="18.85,-6.37 18.86,-6.48 18.88,-6.58 18.90,-6.69 18.94,-6.79 18.98,-6.89 19.04,-6.98 19.10,-7.07 19.18,-7.15 19.26,-7.22 19.34,-7.28 19.44,-7.34 19.53,-7.39 19.64,-7.42 19.74,-7.45 19.85,-7.46 19.95,-7.47" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="19.95,-8.57 18.85,-8.57" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="18.85,-8.57 18.86,-8.46 18.88,-8.36 18.90,-8.25 18.94,-8.15 18.98,-8.05 19.04,-7.96 19.10,-7.87 19.18,-7.79 19.26,-7.72 19.34,-7.66 19.44,-7.60 19.53,-7.55 19.64,-7.52 19.74,-7.49 19.85,-7.48 19.95,-7.47" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="20.74,-5.66 20.74,-9.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="19.95,-6.37 18.95,-6.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="18.95,-6.37 18.96,-6.47 18.97,-6.57 19.00,-6.66 19.03,-6.75 19.07,-6.84 19.12,-6.93 19.18,-7.00 19.25,-7.08 19.32,-7.14 19.40,-7.20 19.48,-7.25 19.57,-7.29 19.66,-7.33 19.76,-7.35 19.86,-7.37 19.95,-7.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="19.95,-8.57 18.75,-8.57" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="18.75,-8.57 18.76,-8.45 18.78,-8.34 18.81,-8.22 18.85,-8.11 18.90,-8.00 18.96,-7.90 19.03,-7.81 19.11,-7.72 19.19,-7.64 19.29,-7.57 19.39,-7.51 19.50,-7.46 19.61,-7.42 19.72,-7.39 19.84,-7.38 19.95,-7.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.57,-8.73 20.57,-7.57" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.11,-8.73 20.64,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.52,-8.67 20.63,-8.79" fill="none" stroke="#adadad" stroke-width="0.005"/>
@@ -320,7 +321,7 @@
 <text x="16.75" y="-6.85" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">بسطة الدور الأرضي ‎+1.20</text>
 <text x="19.44" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">‎+0.35</text>
 <text x="17.10" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">هابط للبدروم</text>
-<text x="17.10" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28</text>
+<text x="17.10" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="20.77" y="-8.15" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">116</text>
 <text x="20.77" y="-7.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">12</text>
 <text x="20.77" y="-6.38" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">215</text>
@@ -388,7 +389,7 @@
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الرموز</text>
 <text x="17.75" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة داخلية جدارية (مقاسها الفعلي)</text>
 <text x="17.75" y="3.10" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">وحدة خارجية على حامل</text>
-<text x="17.75" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نحاس + كابل + صرف (تخطيطي)</text>
+<text x="17.75" y="3.50" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">نحاس + كابل (تخطيطي)؛ والصرف في M-40</text>
 <text x="20.38" y="3.77" font-size="0.094" fill="#d91414" direction="rtl" dominant-baseline="central">EF</text>
 <text x="17.75" y="3.90" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">شفاط حمام إلى صاعد الشفت</text>
 </svg>
