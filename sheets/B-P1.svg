@@ -236,7 +236,7 @@
 <polyline points="8.70,-8.73 18.43,-8.73 18.43,-6.30" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="8.76,-8.73 8.76,-8.75 8.75,-8.77 8.74,-8.78 8.72,-8.79 8.70,-8.79 8.68,-8.79 8.66,-8.78 8.65,-8.77 8.64,-8.75 8.64,-8.73 8.64,-8.71 8.65,-8.69 8.66,-8.68 8.68,-8.67 8.70,-8.67 8.72,-8.67 8.74,-8.68 8.75,-8.69 8.76,-8.71 8.76,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="10.40,-1.80 8.75,-1.80 8.75,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
-<polyline points="8.70,-8.73 8.65,-8.73 8.65,-8.78" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
+<polyline points="8.95,-8.73 8.65,-8.73 8.65,-8.78" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
 <polyline points="12.07,-8.73 18.43,-8.73 18.43,-6.30" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="12.13,-8.73 12.13,-8.75 12.12,-8.77 12.11,-8.78 12.09,-8.79 12.07,-8.79 12.06,-8.79 12.04,-8.78 12.03,-8.77 12.02,-8.75 12.01,-8.73 12.02,-8.71 12.03,-8.69 12.04,-8.68 12.06,-8.67 12.07,-8.67 12.09,-8.67 12.11,-8.68 12.12,-8.69 12.13,-8.71 12.13,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="10.40,-1.80 12.12,-1.80 12.12,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
@@ -261,8 +261,8 @@
 <polyline points="10.40,-1.80 13.71,-1.80 13.71,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="14.33,-0.48 14.32,-0.54 14.30,-0.59 14.26,-0.63 14.21,-0.66 14.15,-0.67 14.09,-0.66 14.04,-0.63 14.00,-0.59 13.98,-0.54 13.97,-0.48 13.98,-0.43 14.00,-0.38 14.04,-0.34 14.09,-0.31 14.15,-0.30 14.21,-0.31 14.26,-0.34 14.30,-0.38 14.32,-0.43 14.33,-0.48" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
 <polyline points="10.40,-1.80 14.25,-1.80 14.25,-0.48" fill="none" stroke="#0059d9" stroke-width="0.013"/>
-<polyline points="8.88,-8.73 8.87,-8.79 8.85,-8.84 8.81,-8.88 8.76,-8.90 8.70,-8.91 8.64,-8.90 8.59,-8.88 8.55,-8.84 8.53,-8.79 8.52,-8.73 8.53,-8.67 8.55,-8.62 8.59,-8.58 8.64,-8.56 8.70,-8.55 8.76,-8.56 8.81,-8.58 8.85,-8.62 8.87,-8.67 8.88,-8.73" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
-<polyline points="10.40,-1.80 8.80,-1.80 8.80,-8.73" fill="none" stroke="#0059d9" stroke-width="0.013"/>
+<polyline points="9.13,-8.73 9.12,-8.79 9.10,-8.84 9.06,-8.88 9.01,-8.90 8.95,-8.91 8.89,-8.90 8.84,-8.88 8.80,-8.84 8.78,-8.79 8.77,-8.73 8.78,-8.67 8.80,-8.62 8.84,-8.58 8.89,-8.56 8.95,-8.55 9.01,-8.56 9.06,-8.58 9.10,-8.62 9.12,-8.67 9.13,-8.73" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
+<polyline points="10.40,-1.80 9.05,-1.80 9.05,-8.73" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="10.47,-1.80 10.47,-1.82 10.46,-1.84 10.44,-1.86 10.42,-1.87 10.40,-1.87 10.38,-1.87 10.36,-1.86 10.34,-1.84 10.33,-1.82 10.33,-1.80 10.33,-1.78 10.34,-1.76 10.36,-1.74 10.38,-1.73 10.40,-1.73 10.42,-1.73 10.44,-1.74 10.46,-1.76 10.47,-1.78 10.47,-1.80" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="10.59,-2.40 10.59,-2.42 10.58,-2.44 10.56,-2.46 10.54,-2.47 10.52,-2.47 10.50,-2.47 10.48,-2.46 10.46,-2.44 10.45,-2.42 10.45,-2.40 10.45,-2.38 10.46,-2.36 10.48,-2.34 10.50,-2.33 10.52,-2.33 10.54,-2.33 10.56,-2.34 10.58,-2.36 10.59,-2.38 10.59,-2.40" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="11.29,-8.55 11.28,-8.58 11.27,-8.60 11.26,-8.61 11.24,-8.62 11.21,-8.62 11.19,-8.62 11.17,-8.61 11.16,-8.60 11.15,-8.58 11.14,-8.55 11.15,-8.53 11.16,-8.51 11.17,-8.50 11.19,-8.49 11.21,-8.48 11.24,-8.49 11.26,-8.50 11.27,-8.51 11.28,-8.53 11.29,-8.55" fill="none" stroke="#804514" stroke-width="0.023"/>
@@ -280,7 +280,7 @@
 <polyline points="14.97,2.70 14.97,2.68 14.96,2.66 14.94,2.64 14.92,2.63 14.90,2.63 14.88,2.63 14.86,2.64 14.84,2.66 14.83,2.68 14.83,2.70 14.83,2.72 14.84,2.74 14.86,2.76 14.88,2.77 14.90,2.77 14.92,2.77 14.94,2.76 14.96,2.74 14.97,2.72 14.97,2.70" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="14.97,3.10 14.97,3.08 14.96,3.06 14.94,3.04 14.92,3.03 14.90,3.03 14.88,3.03 14.86,3.04 14.84,3.06 14.83,3.08 14.83,3.10 14.83,3.12 14.84,3.14 14.86,3.16 14.88,3.17 14.90,3.17 14.92,3.17 14.94,3.16 14.96,3.14 14.97,3.12 14.97,3.10" fill="none" stroke="#804514" stroke-width="0.023"/>
 <text x="16.20" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">صاعد للمدخل</text>
-<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28</text>
+<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="20.77" y="-8.15" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">116</text>
 <text x="20.77" y="-7.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">12</text>
 <text x="20.77" y="-6.38" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">215</text>
@@ -342,14 +342,14 @@
 <text x="13.62" y="-1.79" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">BAS Ø40</text>
 <text x="13.78" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">WM Ø50</text>
 <text x="14.15" y="-0.78" font-size="0.112" fill="#d900a6" direction="rtl" dominant-baseline="central">HTR-B 50 لتر</text>
-<text x="8.70" y="-9.03" font-size="0.112" fill="#d900a6" direction="rtl" dominant-baseline="central">HTR-B2 15 لتر تحت الحوض</text>
+<text x="8.95" y="-9.03" font-size="0.112" fill="#d900a6" direction="rtl" dominant-baseline="central">HTR-B2 15 لتر تحت الحوض</text>
 <text x="10.40" y="-1.58" font-size="0.112" fill="#0059d9" direction="rtl" dominant-baseline="central">نازل التغذية من الأرضي (في السقف)</text>
 <text x="10.62" y="-2.62" font-size="0.112" fill="#804514" direction="rtl" dominant-baseline="central">S1 Ø110</text>
 <text x="11.31" y="-8.78" font-size="0.112" fill="#804514" direction="rtl" dominant-baseline="central">S2 Ø110 (المطابخ)</text>
 <text x="18.43" y="-5.55" font-size="0.125" fill="#804514" direction="rtl" dominant-baseline="central">بيارة رفع الصرف 120 × 100 — طلمبتان VXm 10/50 وإنذار</text>
 <text x="18.43" y="-9.38" font-size="0.112" fill="#804514" direction="rtl" dominant-baseline="central">طرد البيارة 2" بعروة أعلى الشارع بـ 30 سم ← غرفة التفتيش 1</text>
 <text x="10.87" y="-9.38" font-size="0.112" fill="#804514" direction="rtl" dominant-baseline="central">S1 معلق في سقف البدروم بميل 1–2%، وS2 ← غرفة التفتيش 1</text>
-<text x="18.43" y="-5.35" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">الفروع الأطول من 4 م (حوض B2 وغسالة الأطباق ومرحاض B4) بتهوية فرعية Ø50 إلى تهوية البيارة Ø75، وهي في سقف البدروم بميل 1% إلى البيارة ثم في مجرى مخفي بركن الواجهة الشمالية شرق بروز السلم إلى أعلى الدروة</text>
+<text x="18.43" y="-5.35" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">فروع البدروم كلها أطول من 4 م إلى البيارة: مجمع Ø110 تحت البلاطة تتصل به الأجهزة بفروع قصيرة، وصمام هواء AAV (EN 12380) فوق منسوب كل جهاز بدل مواسير تهوية في السقف (PLB-10)؛ وتهوية البيارة Ø75 في مجرى مخفي بركن الواجهة الشمالية شرق بروز السلم إلى أعلى الدروة</text>
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الرموز</text>
 <text x="17.75" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">تغذية باردة PP-R (CW)</text>
 <text x="17.75" y="3.10" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">تغذية ساخنة PP-R معزولة (HW)</text>

@@ -114,10 +114,11 @@
 <polygon points="15.79,-8.73 16.95,-8.73 16.95,-8.93 15.79,-8.93" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.14,-5.66 20.14,-9.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.44,-5.66 20.44,-9.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="19.95,-6.37 18.85,-6.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="18.85,-6.37 18.86,-6.48 18.88,-6.58 18.90,-6.69 18.94,-6.79 18.98,-6.89 19.04,-6.98 19.10,-7.07 19.18,-7.15 19.26,-7.22 19.34,-7.28 19.44,-7.34 19.53,-7.39 19.64,-7.42 19.74,-7.45 19.85,-7.46 19.95,-7.47" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="19.95,-8.57 18.85,-8.57" fill="none" stroke="#adadad" stroke-width="0.005"/>
-<polyline points="18.85,-8.57 18.86,-8.46 18.88,-8.36 18.90,-8.25 18.94,-8.15 18.98,-8.05 19.04,-7.96 19.10,-7.87 19.18,-7.79 19.26,-7.72 19.34,-7.66 19.44,-7.60 19.53,-7.55 19.64,-7.52 19.74,-7.49 19.85,-7.48 19.95,-7.47" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="20.74,-5.66 20.74,-9.00" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="19.95,-6.37 18.95,-6.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="18.95,-6.37 18.96,-6.47 18.97,-6.57 19.00,-6.66 19.03,-6.75 19.07,-6.84 19.12,-6.93 19.18,-7.00 19.25,-7.08 19.32,-7.14 19.40,-7.20 19.48,-7.25 19.57,-7.29 19.66,-7.33 19.76,-7.35 19.86,-7.37 19.95,-7.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="19.95,-8.57 18.75,-8.57" fill="none" stroke="#adadad" stroke-width="0.005"/>
+<polyline points="18.75,-8.57 18.76,-8.45 18.78,-8.34 18.81,-8.22 18.85,-8.11 18.90,-8.00 18.96,-7.90 19.03,-7.81 19.11,-7.72 19.19,-7.64 19.29,-7.57 19.39,-7.51 19.50,-7.46 19.61,-7.42 19.72,-7.39 19.84,-7.38 19.95,-7.37" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.57,-8.73 20.57,-7.57" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.11,-8.73 20.64,-8.73" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="20.52,-8.67 20.63,-8.79" fill="none" stroke="#adadad" stroke-width="0.005"/>
@@ -311,17 +312,17 @@
 <polyline points="8.03,-3.41 8.02,-3.43 8.01,-3.44 8.00,-3.46 7.98,-3.46 7.96,-3.47 7.95,-3.46 7.93,-3.46 7.92,-3.44 7.91,-3.43 7.91,-3.41 7.91,-3.39 7.92,-3.37 7.93,-3.36 7.95,-3.35 7.96,-3.35 7.98,-3.35 8.00,-3.36 8.01,-3.37 8.02,-3.39 8.03,-3.41" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="10.40,-1.80 8.02,-1.80 8.02,-3.46" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="8.60,-2.10 7.92,-2.10 7.92,-3.46" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
-<polyline points="12.04,-8.73 11.21,-8.73 11.21,-8.55" fill="none" stroke="#804514" stroke-width="0.023"/>
-<polyline points="12.10,-8.73 12.10,-8.75 12.09,-8.77 12.08,-8.78 12.06,-8.79 12.04,-8.79 12.02,-8.79 12.00,-8.78 11.99,-8.77 11.98,-8.75 11.98,-8.73 11.98,-8.71 11.99,-8.69 12.00,-8.68 12.02,-8.67 12.04,-8.67 12.06,-8.67 12.08,-8.68 12.09,-8.69 12.10,-8.71 12.10,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
-<polyline points="10.40,-1.80 12.09,-1.80 12.09,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
-<polyline points="12.74,-8.73 11.21,-8.73 11.21,-8.55" fill="none" stroke="#804514" stroke-width="0.023"/>
-<polyline points="12.80,-8.73 12.80,-8.75 12.79,-8.77 12.78,-8.78 12.76,-8.79 12.74,-8.79 12.72,-8.79 12.70,-8.78 12.69,-8.77 12.68,-8.75 12.68,-8.73 12.68,-8.71 12.69,-8.69 12.70,-8.68 12.72,-8.67 12.74,-8.67 12.76,-8.67 12.78,-8.68 12.79,-8.69 12.80,-8.71 12.80,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
-<polyline points="10.40,-1.80 12.79,-1.80 12.79,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
-<polyline points="12.74,-8.73 12.69,-8.73 12.69,-8.78" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
+<polyline points="12.34,-8.73 11.21,-8.73 11.21,-8.55" fill="none" stroke="#804514" stroke-width="0.023"/>
+<polyline points="12.40,-8.73 12.40,-8.75 12.39,-8.77 12.38,-8.78 12.36,-8.79 12.34,-8.79 12.32,-8.79 12.30,-8.78 12.29,-8.77 12.28,-8.75 12.28,-8.73 12.28,-8.71 12.29,-8.69 12.30,-8.68 12.32,-8.67 12.34,-8.67 12.36,-8.67 12.38,-8.68 12.39,-8.69 12.40,-8.71 12.40,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
+<polyline points="10.40,-1.80 12.39,-1.80 12.39,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
+<polyline points="13.04,-8.73 11.21,-8.73 11.21,-8.55" fill="none" stroke="#804514" stroke-width="0.023"/>
+<polyline points="13.10,-8.73 13.10,-8.75 13.09,-8.77 13.08,-8.78 13.06,-8.79 13.04,-8.79 13.02,-8.79 13.00,-8.78 12.99,-8.77 12.98,-8.75 12.98,-8.73 12.98,-8.71 12.99,-8.69 13.00,-8.68 13.02,-8.67 13.04,-8.67 13.06,-8.67 13.08,-8.68 13.09,-8.69 13.10,-8.71 13.10,-8.73" fill="none" stroke="#804514" stroke-width="0.023"/>
+<polyline points="10.40,-1.80 13.09,-1.80 13.09,-8.78" fill="none" stroke="#0059d9" stroke-width="0.013"/>
+<polyline points="13.29,-8.73 12.99,-8.73 12.99,-8.78" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
 <polyline points="8.78,-2.10 8.77,-2.16 8.75,-2.21 8.71,-2.25 8.66,-2.28 8.60,-2.29 8.54,-2.28 8.49,-2.25 8.45,-2.21 8.43,-2.16 8.42,-2.10 8.43,-2.05 8.45,-2.00 8.49,-1.96 8.54,-1.93 8.60,-1.93 8.66,-1.93 8.71,-1.96 8.75,-2.00 8.77,-2.05 8.78,-2.10" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
 <polyline points="10.40,-1.80 8.70,-1.80 8.70,-2.10" fill="none" stroke="#0059d9" stroke-width="0.013"/>
-<polyline points="12.92,-8.73 12.91,-8.79 12.89,-8.84 12.85,-8.88 12.80,-8.90 12.74,-8.91 12.68,-8.90 12.63,-8.88 12.59,-8.84 12.57,-8.79 12.56,-8.73 12.57,-8.67 12.59,-8.62 12.63,-8.58 12.68,-8.56 12.74,-8.55 12.80,-8.56 12.85,-8.58 12.89,-8.62 12.91,-8.67 12.92,-8.73" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
-<polyline points="10.40,-1.80 12.84,-1.80 12.84,-8.73" fill="none" stroke="#0059d9" stroke-width="0.013"/>
+<polyline points="13.47,-8.73 13.46,-8.79 13.44,-8.84 13.40,-8.88 13.35,-8.90 13.29,-8.91 13.23,-8.90 13.18,-8.88 13.14,-8.84 13.12,-8.79 13.11,-8.73 13.12,-8.67 13.14,-8.62 13.18,-8.58 13.23,-8.56 13.29,-8.55 13.35,-8.56 13.40,-8.58 13.44,-8.62 13.46,-8.67 13.47,-8.73" fill="none" stroke="#d900a6" stroke-width="0.013" stroke-dasharray="0.100 0.050"/>
+<polyline points="10.40,-1.80 13.39,-1.80 13.39,-8.73" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="10.47,-1.80 10.47,-1.82 10.46,-1.84 10.44,-1.86 10.42,-1.87 10.40,-1.87 10.38,-1.87 10.36,-1.86 10.34,-1.84 10.33,-1.82 10.33,-1.80 10.33,-1.78 10.34,-1.76 10.36,-1.74 10.38,-1.73 10.40,-1.73 10.42,-1.73 10.44,-1.74 10.46,-1.76 10.47,-1.78 10.47,-1.80" fill="none" stroke="#0059d9" stroke-width="0.013"/>
 <polyline points="10.59,-2.40 10.59,-2.42 10.58,-2.44 10.56,-2.46 10.54,-2.47 10.52,-2.47 10.50,-2.47 10.48,-2.46 10.46,-2.44 10.45,-2.42 10.45,-2.40 10.45,-2.38 10.46,-2.36 10.48,-2.34 10.50,-2.33 10.52,-2.33 10.54,-2.33 10.56,-2.34 10.58,-2.36 10.59,-2.38 10.59,-2.40" fill="none" stroke="#804514" stroke-width="0.023"/>
 <polyline points="11.29,-8.55 11.28,-8.58 11.27,-8.60 11.26,-8.61 11.24,-8.62 11.21,-8.62 11.19,-8.62 11.17,-8.61 11.16,-8.60 11.15,-8.58 11.14,-8.55 11.15,-8.53 11.16,-8.51 11.17,-8.50 11.19,-8.49 11.21,-8.48 11.24,-8.49 11.26,-8.50 11.27,-8.51 11.28,-8.53 11.29,-8.55" fill="none" stroke="#804514" stroke-width="0.023"/>
@@ -340,7 +341,7 @@
 <text x="16.75" y="-6.85" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">بسطة الدور الأرضي ‎+1.20</text>
 <text x="19.44" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">‎+0.35</text>
 <text x="17.10" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">هابط للبدروم</text>
-<text x="17.10" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28</text>
+<text x="17.10" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="20.77" y="-8.15" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">116</text>
 <text x="20.77" y="-7.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">12</text>
 <text x="20.77" y="-6.38" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">215</text>
@@ -402,10 +403,10 @@
 <text x="9.30" y="-2.08" font-size="0.088" fill="#804514" direction="rtl" dominant-baseline="central">Ø110 في رف مبلّط 1%</text>
 <text x="8.72" y="-1.95" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">WC Ø110</text>
 <text x="8.08" y="-3.25" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">BAS Ø40</text>
-<text x="12.16" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">DW Ø40</text>
-<text x="12.86" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">KS Ø50</text>
+<text x="12.46" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">DW Ø40</text>
+<text x="13.16" y="-8.57" font-size="0.100" fill="#804514" direction="rtl" dominant-baseline="central">KS Ø50</text>
 <text x="8.60" y="-2.40" font-size="0.112" fill="#d900a6" direction="rtl" dominant-baseline="central">HTR-G 100 لتر</text>
-<text x="12.74" y="-9.03" font-size="0.112" fill="#d900a6" direction="rtl" dominant-baseline="central">HTR-G8 15 لتر تحت الحوض</text>
+<text x="13.29" y="-9.03" font-size="0.112" fill="#d900a6" direction="rtl" dominant-baseline="central">HTR-G8 15 لتر تحت الحوض</text>
 <text x="10.40" y="-1.58" font-size="0.112" fill="#0059d9" direction="rtl" dominant-baseline="central">صاعد التغذية</text>
 <text x="10.62" y="-2.62" font-size="0.112" fill="#804514" direction="rtl" dominant-baseline="central">S1 Ø110</text>
 <text x="11.31" y="-8.78" font-size="0.112" fill="#804514" direction="rtl" dominant-baseline="central">S2 Ø110 (المطابخ)</text>

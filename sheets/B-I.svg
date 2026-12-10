@@ -47,10 +47,9 @@
 <path d="M19.38,-8.68 L19.38,-9.02 L20.02,-9.02 L20.02,-8.68 L19.38,-8.68Z" fill="#adadad" fill-rule="evenodd" stroke="#808080" stroke-width="0.007"/>
 <path d="M19.95,2.82 L20.45,2.82 L20.45,2.58 L19.95,2.58Z" fill="#ede6cc" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
 <path d="M19.95,3.27 L20.45,3.27 L20.45,3.03 L19.95,3.03Z" fill="#e0e6ed" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
-<path d="M19.95,3.72 L20.45,3.72 L20.45,3.48 L19.95,3.48Z" fill="#f2dbbd" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
-<path d="M11.95,2.82 L12.45,2.82 L12.45,2.58 L11.95,2.58Z" fill="#dbdbd1" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
-<path d="M11.95,3.27 L12.45,3.27 L12.45,3.03 L11.95,3.03Z" fill="#ebe0d1" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
-<path d="M11.95,3.72 L12.45,3.72 L12.45,3.48 L11.95,3.48Z" fill="#d9e0d9" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
+<path d="M19.95,3.72 L20.45,3.72 L20.45,3.48 L19.95,3.48Z" fill="#dbdbd1" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
+<path d="M11.95,2.82 L12.45,2.82 L12.45,2.58 L11.95,2.58Z" fill="#ebe0d1" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
+<path d="M11.95,3.27 L12.45,3.27 L12.45,3.03 L11.95,3.03Z" fill="#d9e0d9" fill-rule="evenodd" stroke="#737373" stroke-width="0.005"/>
 <polyline points="4.03,-0.32 4.03,-1.70" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="4.33,-0.32 4.33,-1.70" fill="none" stroke="#adadad" stroke-width="0.005"/>
 <polyline points="4.12,-0.32 4.12,-1.70" fill="none" stroke="#adadad" stroke-width="0.005"/>
@@ -380,7 +379,7 @@
 <polyline points="10.18,-4.38 10.18,-4.62" fill="none" stroke="#000000" stroke-width="0.005"/>
 <polygon points="14.55,-0.28 15.76,-0.28 15.76,-2.46 14.55,-2.46" fill="none" stroke="#4c4c4c" stroke-width="0.007" stroke-dasharray="0.060 0.040"/>
 <text x="16.20" y="-8.15" font-size="0.131" fill="#737373" direction="rtl" dominant-baseline="central">صاعد للمدخل</text>
-<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28</text>
+<text x="16.20" y="-7.93" font-size="0.105" fill="#737373" direction="rtl" dominant-baseline="central">14 × 19.6 سم، نائمة 28 — قائم يُقاس، لا يُعاد تنفيذه</text>
 <text x="20.77" y="-8.15" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">116</text>
 <text x="20.77" y="-7.51" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">12</text>
 <text x="20.77" y="-6.38" font-size="0.175" fill="#737373" direction="rtl" dominant-baseline="central">215</text>
@@ -447,12 +446,11 @@
 <text x="18.67" y="-7.85" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">F4 — 2.4 م²</text>
 <text x="13.94" y="-7.29" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">F4 — 2.8 م²</text>
 <text x="15.36" y="-6.54" font-size="0.138" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.038" paint-order="stroke">F5 — 1.9 م²</text>
-<text x="15.64" y="-1.37" font-size="0.100" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.028" paint-order="stroke" transform="rotate(-90 15.64,-1.37)">دش: مصرف خطي بميل واحد 1.5%</text>
+<text x="15.64" y="-1.37" font-size="0.100" fill="#000000" direction="rtl" dominant-baseline="central" stroke="#fff" stroke-width="0.028" paint-order="stroke" transform="rotate(-90 15.64,-1.37)">دش: بالوعة منخفضة وبلاط 30 × 30 R11 بميول 1.5% إليها (FIN-13)</text>
 <text x="16.60" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F1: بورسلين 60 × 120 مطفي فرز أول (كليوباترا New Misty)</text>
 <text x="16.60" y="3.15" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F2: بورسلين 60 × 60 مطفي فرز أول (كليوباترا Levanty Ash)</text>
-<text x="16.60" y="3.60" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F3: SPC 5 مم مظهر البلوط بعازل 1 مم ووزرة مطابقة</text>
-<text x="8.60" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F4: سيراميك 60 × 60 مطفي فرز أول بعد معالجة الرطوبة (البدروم)</text>
-<text x="8.60" y="3.15" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F5: رخام جلالة مطفي بحزوز مانعة للانزلاق</text>
-<text x="8.60" y="3.60" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F6: جريس 2 سم 60 × 60 على فرشة مونة كاملة (كليوباترا Gres)</text>
+<text x="16.60" y="3.60" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F4: سيراميك 60 × 60 مطفي فرز أول بعد معالجة الرطوبة (البدروم)</text>
+<text x="8.60" y="2.70" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F5: رخام جلالة مطفي بحزوز مانعة للانزلاق</text>
+<text x="8.60" y="3.15" font-size="0.150" fill="#000000" direction="rtl" dominant-baseline="central">F6: جريس 2 سم 60 × 60 على فرشة مونة كاملة (كليوباترا Gres)</text>
 <text x="19.00" y="2.30" font-size="0.188" fill="#000000" direction="rtl" dominant-baseline="central">مفتاح الأرضيات</text>
 </svg>
