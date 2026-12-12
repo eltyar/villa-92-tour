@@ -285,6 +285,7 @@
 <polyline points="15.36,-3.63 15.36,-3.64 15.35,-3.65 15.34,-3.66 15.33,-3.66 15.32,-3.67 15.31,-3.66 15.30,-3.66 15.29,-3.65 15.29,-3.64 15.29,-3.63 15.29,-3.62 15.29,-3.61 15.30,-3.60 15.31,-3.60 15.32,-3.59 15.33,-3.60 15.34,-3.60 15.35,-3.61 15.36,-3.62 15.36,-3.63" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="15.35,-3.66 15.42,-3.73" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="15.42,-3.73 15.46,-3.70" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polygon points="12.67,-8.40 12.96,-8.40 12.96,-8.46 12.67,-8.46" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="12.89,-5.76 12.89,-5.79 12.88,-5.81 12.86,-5.83 12.84,-5.84 12.81,-5.84 12.79,-5.84 12.77,-5.83 12.75,-5.81 12.74,-5.79 12.73,-5.76 12.74,-5.74 12.75,-5.72 12.77,-5.70 12.79,-5.69 12.81,-5.68 12.84,-5.69 12.86,-5.70 12.88,-5.72 12.89,-5.74 12.89,-5.76" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="12.76,-5.71 12.87,-5.82" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="12.76,-5.82 12.87,-5.71" fill="none" stroke="#d91414" stroke-width="0.011"/>
@@ -442,15 +443,13 @@
 <text x="15.92" y="-4.56" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-01</text>
 <text x="17.50" y="-8.28" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-01</text>
 <text x="11.38" y="-3.33" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-01</text>
-<text x="12.91" y="-5.56" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-01</text>
-<text x="4.68" y="-4.56" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-01</text>
-<text x="6.16" y="-2.44" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
+<text x="12.91" y="-8.23" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-01</text>
+<text x="4.68" y="-4.56" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
 <text x="4.68" y="-8.28" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
 <text x="8.30" y="-8.28" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
 <text x="8.60" y="-5.53" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
 <text x="8.63" y="-0.80" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
-<text x="8.63" y="-2.63" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-02</text>
-<text x="9.53" y="-2.63" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-03</text>
+<text x="8.63" y="-2.63" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-03</text>
 <text x="9.74" y="-3.29" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-03</text>
 <text x="9.29" y="-4.27" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-03</text>
 <text x="20.74" y="-5.33" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">B-03</text>

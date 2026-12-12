@@ -356,6 +356,7 @@
 <polyline points="9.29,-5.26 9.28,-5.27 9.28,-5.28 9.27,-5.29 9.26,-5.29 9.25,-5.29 9.24,-5.29 9.23,-5.29 9.22,-5.28 9.22,-5.27 9.21,-5.26 9.22,-5.25 9.22,-5.24 9.23,-5.23 9.24,-5.22 9.25,-5.22 9.26,-5.22 9.27,-5.23 9.28,-5.24 9.28,-5.25 9.29,-5.26" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="9.28,-5.28 9.35,-5.36" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="9.35,-5.36 9.39,-5.33" fill="none" stroke="#d91414" stroke-width="0.011"/>
+<polygon points="12.80,-8.40 13.08,-8.40 13.08,-8.46 12.80,-8.46" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="14.03,-6.95 14.03,-6.97 14.01,-7.00 14.00,-7.01 13.97,-7.03 13.95,-7.03 13.93,-7.03 13.90,-7.01 13.89,-7.00 13.87,-6.97 13.87,-6.95 13.87,-6.93 13.89,-6.90 13.90,-6.89 13.93,-6.87 13.95,-6.87 13.97,-6.87 14.00,-6.89 14.01,-6.90 14.03,-6.93 14.03,-6.95" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="13.89,-6.89 14.01,-7.01" fill="none" stroke="#d91414" stroke-width="0.011"/>
 <polyline points="13.89,-7.01 14.01,-6.89" fill="none" stroke="#d91414" stroke-width="0.011"/>
@@ -486,7 +487,8 @@
 <text x="4.68" y="-4.56" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-02</text>
 <text x="4.68" y="-8.28" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-02</text>
 <text x="8.30" y="-8.28" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-02</text>
-<text x="14.05" y="-6.75" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-02</text>
+<text x="13.04" y="-8.23" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-02</text>
+<text x="13.85" y="-5.43" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-03</text>
 <text x="9.29" y="-4.27" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-03</text>
 <text x="11.18" y="-3.18" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-03</text>
 <text x="12.09" y="-0.79" font-size="0.106" fill="#d91414" direction="rtl" dominant-baseline="central">A-03</text>
